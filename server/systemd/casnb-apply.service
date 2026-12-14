@@ -1,0 +1,33 @@
+# Country & ASN Block - validate the WordPress-generated list and apply it (root).
+# sudo cp casnb-apply.service casnb-apply.timer casnb-apply.path /etc/systemd/system/
+# sudo systemctl edit casnb-apply.service     (your settings go there, in one [Service] block:
+#   Environment=CASNB_SRC=<path from the plugin's Server level tab>
+#   Environment=CASNB_FW=none        only if a CDN such as Cloudflare is in front
+#   Environment=CASNB_APACHE=yes     only for Apache facing the internet
+#   Environment=CASNB_ALLOW_WIDE=1   only for allow-only country mode
+#  When the plugin later asks you to change the path, change only the CASNB_SRC line.)
+# sudo systemctl daemon-reload && sudo systemctl enable --now casnb-apply.timer casnb-apply.path
+[Unit]
+Description=Country & ASN Block: validate and apply the block list
+After=network-online.target nginx.service apache2.service ufw.service docker.service
+Wants=network-online.target
+# A list that changes non-stop cannot make nginx reload non-stop.
+StartLimitIntervalSec=600
+StartLimitBurst=6
+
+[Service]
+Type=oneshot
+Environment=CASNB_SRC=/var/lib/casnb-data/example.com/casnb-blocklist.txt
+Environment=CASNB_FW=nft
+Environment=CASNB_NGINX=auto
+Environment=CASNB_APACHE=no
+# Allow-only country mode produces very wide ranges; allow them only if you use that mode.
+# Environment=CASNB_ALLOW_WIDE=1
+ExecStart=/usr/local/sbin/casnb-apply
+Nice=10
+IOSchedulingClass=idle
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+ReadWritePaths=/etc/nginx/casnb /etc/apache2/casnb /run
+NoNewPrivileges=yes

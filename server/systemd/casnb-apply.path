@@ -1,0 +1,10 @@
+# Optional: apply right after WordPress regenerates the list.
+[Unit]
+Description=Watch the Country & ASN Block block list
+
+[Path]
+PathChanged=/var/lib/casnb-data/example.com/casnb-blocklist.txt
+Unit=casnb-apply.service
+
+[Install]
+WantedBy=multi-user.target

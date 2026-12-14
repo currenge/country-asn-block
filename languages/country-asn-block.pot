@@ -1,0 +1,5004 @@
+# Copyright (C) 2026 ziegel
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Country & ASN Block 2.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/country-asn-block\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T20:38:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: country-asn-block\n"
+
+#. Plugin Name of the plugin
+#: country-asn-block.php
+#: includes/class-admin.php:145
+#: includes/class-admin.php:291
+msgid "Country & ASN Block"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: country-asn-block.php
+msgid "https://github.com/currenge/country-asn-block"
+msgstr ""
+
+#. Description of the plugin
+#: country-asn-block.php
+msgid "Block visitors by country or by network (ASN) using a local, automatically synchronised MMDB database. Works behind reverse proxies (nginx in front of Apache) and can generate server-level rules for nginx, Apache and ipset."
+msgstr ""
+
+#. Author of the plugin
+#: country-asn-block.php
+msgid "ziegel"
+msgstr ""
+
+#. Author URI of the plugin
+#: country-asn-block.php
+msgid "https://profiles.wordpress.org/ziegel/"
+msgstr ""
+
+#: includes/class-admin-door.php:70
+msgid "Country & ASN Block: set up emergency login (3 minutes)."
+msgstr ""
+
+#: includes/class-admin-door.php:71
+msgid "If a rule ever blocks you, a secret link with a backup code or a code sent to your verified e-mail gets you back in, without FTP or SSH."
+msgstr ""
+
+#: includes/class-admin-door.php:72
+msgid "Set it up now"
+msgstr ""
+
+#: includes/class-admin-door.php:75
+msgid "Country & ASN Block: your WordPress login address changed after the emergency link was created."
+msgstr ""
+
+#. translators: 1: saved address, 2: current address
+#: includes/class-admin-door.php:77
+#, php-format
+msgid "The emergency sign-in would send you to %1$s, but the login page is now %2$s. Create a new secret link: the old one is erased and the new one points to the current login address."
+msgstr ""
+
+#: includes/class-admin-door.php:78
+msgid "Create a new link"
+msgstr ""
+
+#: includes/class-admin-door.php:82
+msgid "Country & ASN Block: the emergency sign-in was used"
+msgstr ""
+
+#. translators: 1: date, 2: connection address
+#: includes/class-admin-door.php:85
+#, php-format
+msgid "on %1$s (connection address %2$s). No visitor address could be detected, so only that browser is let through for 24 hours. Fix IP detection, and if this was not you, remove the browser pass under Emergency login, change your password and create a new link and new codes."
+msgstr ""
+
+#. translators: 1: date, 2: connection address
+#: includes/class-admin-door.php:85
+#: includes/class-admin.php:784
+#: includes/class-admin.php:785
+msgid "unknown"
+msgstr ""
+
+#. translators: 1: date, 2: IP address
+#: includes/class-admin-door.php:88
+#, php-format
+msgid "on %1$s from %2$s. That address is let through for 24 hours. If this was not you, remove it under Emergency login, change your password and create a new link and new codes."
+msgstr ""
+
+#: includes/class-admin-door.php:90
+#: includes/class-admin-setup.php:389
+#: includes/class-admin-setup.php:412
+#: includes/class-admin-setup.php:420
+msgid "I know, hide this"
+msgstr ""
+
+#: includes/class-admin-door.php:91
+#: includes/class-admin-setup.php:231
+#: includes/class-admin.php:1287
+msgid "Open Emergency login"
+msgstr ""
+
+#: includes/class-admin-door.php:106
+msgid "Emergency login: get back in when a rule blocks you"
+msgstr ""
+
+#: includes/class-admin-door.php:107
+msgid "Prepare this once, now, while you can still log in. If your country or network is ever blocked (for example while you travel), you open your secret link from any device and type ONE code: a backup code, or a 6-digit code that the site e-mails to your verified address. Your device is then let through for 24 hours and you log in to WordPress with your normal user name and password."
+msgstr ""
+
+#: includes/class-admin-door.php:110
+msgid "Verify your e-mail address"
+msgstr ""
+
+#: includes/class-admin-door.php:111
+msgid "Create and save the secret link"
+msgstr ""
+
+#: includes/class-admin-door.php:112
+msgid "Create and save the backup codes"
+msgstr ""
+
+#: includes/class-admin-door.php:119
+msgid "Emergency login is ready."
+msgstr ""
+
+#: includes/class-admin-door.php:119
+msgid "Tip: set up both the e-mail and the backup codes, so you have a second way in."
+msgstr ""
+
+#: includes/class-admin-door.php:124
+msgid "Step 1 — Verify your e-mail address"
+msgstr ""
+
+#: includes/class-admin-door.php:125
+msgid "Sign-in codes are sent only to an address that you confirmed with a 6-digit code (the last one confirmed); the secret link is never e-mailed. Use an address you can read when the site is down, preferably not one hosted on this site."
+msgstr ""
+
+#. translators: 1: e-mail address, 2: date
+#: includes/class-admin-door.php:130
+#, php-format
+msgid "Verified: %1$s (on %2$s)."
+msgstr ""
+
+#. translators: 1: e-mail address, 2: time
+#: includes/class-admin-door.php:137
+#, php-format
+msgid "We sent a 6-digit code to %1$s. Type it here before %2$s:"
+msgstr ""
+
+#: includes/class-admin-door.php:139
+msgid "Verify"
+msgstr ""
+
+#: includes/class-admin-door.php:144
+msgid "Use another address:"
+msgstr ""
+
+#: includes/class-admin-door.php:144
+msgid "Your e-mail address:"
+msgstr ""
+
+#: includes/class-admin-door.php:146
+msgid "Send a confirmation code"
+msgstr ""
+
+#: includes/class-admin-door.php:147
+msgid "The code is valid for 10 minutes; 5 wrong tries cancel it. The verified address changes only after the new one is confirmed."
+msgstr ""
+
+#: includes/class-admin-door.php:149
+msgid "Remove the verified address"
+msgstr ""
+
+#: includes/class-admin-door.php:154
+msgid "Step 2 — Your secret emergency link"
+msgstr ""
+
+#: includes/class-admin-door.php:155
+msgid "A very long, secret address that opens the emergency sign-in page even when your country or network is blocked. Anyone without it sees nothing special. Save it in your password manager or print it."
+msgstr ""
+
+#: includes/class-admin-door.php:164
+msgid "Your secret link:"
+msgstr ""
+
+#: includes/class-admin-door.php:165
+msgid "Secret emergency sign-in link"
+msgstr ""
+
+#: includes/class-admin-door.php:166
+msgid "Shown here to administrators only and never e-mailed. Copy it to your password manager or print it. It is stored encrypted with the keys in wp-config.php, so a copy of the database alone does not reveal it."
+msgstr ""
+
+#. translators: %s: login address
+#: includes/class-admin-door.php:170
+#, php-format
+msgid "After a correct code the page sends you to this login address (saved when the link was created): %s"
+msgstr ""
+
+#. translators: %s: current login address
+#: includes/class-admin-door.php:173
+#, php-format
+msgid "Your login address is now %s (a security plugin or a setting changed it). Create a new link below: the old link is erased and the new one points to the new login address."
+msgstr ""
+
+#: includes/class-admin-door.php:175
+msgid "If a plugin or setting later changes your login address, create a new link here; this page warns you when that happens."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin-door.php:181
+#, php-format
+msgid "A secret link exists (created %s) but was made by version 1.2.0 or older, which kept only a scrambled form, so it cannot be shown. Click \"Refresh link\" to get one you can copy here; the old one stops working."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin-door.php:185
+#, php-format
+msgid "A secret link exists (created %s) and still works, but it cannot be shown here: its encrypted copy can no longer be opened (for example after the security keys in wp-config.php were changed). If you have no saved copy, click \"Refresh link\"; the old one then stops working."
+msgstr ""
+
+#: includes/class-admin-door.php:188
+#: includes/class-admin-setup.php:283
+msgid "Refresh link (make a new one)"
+msgstr ""
+
+#: includes/class-admin-door.php:188
+msgid "Create my secret link"
+msgstr ""
+
+#: includes/class-admin-door.php:190
+msgid "Refresh link: the old link stops working at once, and devices it let through lose their pass."
+msgstr ""
+
+#: includes/class-admin-door.php:195
+msgid "Step 3 — Backup codes"
+msgstr ""
+
+#: includes/class-admin-door.php:196
+msgid "Ten codes for the day e-mail does not work. Each code works once. Keep them somewhere safe that is NOT this website: a password manager, a printed page in a drawer."
+msgstr ""
+
+#. translators: 1: site URL, 2: date
+#: includes/class-admin-door.php:200
+#, php-format
+msgid "Country & ASN Block backup codes for %1$s, created %2$s. Each code works once."
+msgstr ""
+
+#: includes/class-admin-door.php:204
+msgid "Your backup codes (shown only now):"
+msgstr ""
+
+#: includes/class-admin-door.php:211
+msgid "Download as a text file"
+msgstr ""
+
+#: includes/class-admin-door.php:211
+msgid "Print"
+msgstr ""
+
+#. translators: 1: number of codes, 2: date
+#: includes/class-admin-door.php:214
+#, php-format
+msgid "%1$d unused code left (set created %2$s)."
+msgid_plural "%1$d unused codes left (set created %2$s)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-door.php:218
+msgid "Your backup codes were made by an older version (before 1.2.2). They still work, but checking them is slow, so the page may ask you to paste one at a time. Create new codes now and keep the new list."
+msgstr ""
+
+#: includes/class-admin-door.php:220
+msgid "Create new codes (the old ones stop working)"
+msgstr ""
+
+#: includes/class-admin-door.php:220
+msgid "Create my backup codes"
+msgstr ""
+
+#: includes/class-admin-door.php:225
+msgid "Devices let through by the emergency sign-in"
+msgstr ""
+
+#: includes/class-admin-door.php:227
+msgid "None right now."
+msgstr ""
+
+#. translators: 1: date, 2: browser
+#: includes/class-admin-door.php:232
+msgid "Browser without a detected address"
+msgstr ""
+
+#. translators: 1: date, 2: browser
+#: includes/class-admin-door.php:232
+#, php-format
+msgid "valid until %1$s · %2$s"
+msgstr ""
+
+#: includes/class-admin-door.php:233
+#: includes/class-admin-door.php:239
+#: includes/class-admin.php:238
+#: includes/class-admin.php:1254
+#: includes/class-admin.php:1304
+msgid "Remove"
+msgstr ""
+
+#. translators: 1: IP range, 2: date
+#: includes/class-admin-door.php:238
+#, php-format
+msgid "until %s"
+msgstr ""
+
+#: includes/class-admin-door.php:245
+msgid "secret link created"
+msgstr ""
+
+#: includes/class-admin-door.php:246
+msgid "backup codes created"
+msgstr ""
+
+#: includes/class-admin-door.php:247
+msgid "e-mail address verified"
+msgstr ""
+
+#: includes/class-admin-door.php:248
+msgid "e-mail address removed"
+msgstr ""
+
+#: includes/class-admin-door.php:249
+msgid "sign-in code e-mailed"
+msgstr ""
+
+#: includes/class-admin-door.php:250
+msgid "let in with a backup code"
+msgstr ""
+
+#: includes/class-admin-door.php:251
+msgid "let in with an e-mailed code"
+msgstr ""
+
+#: includes/class-admin-door.php:252
+msgid "wrong backup code"
+msgstr ""
+
+#: includes/class-admin-door.php:253
+msgid "wrong e-mailed code"
+msgstr ""
+
+#: includes/class-admin-door.php:254
+msgid "emergency page opened"
+msgstr ""
+
+#: includes/class-admin-door.php:255
+msgid "code requested (verified address)"
+msgstr ""
+
+#: includes/class-admin-door.php:256
+msgid "code requested with a wrong e-mail address (nothing sent)"
+msgstr ""
+
+#: includes/class-admin-door.php:257
+msgid "daily limit of code e-mails reached (only backup codes work until tomorrow)"
+msgstr ""
+
+#: includes/class-admin-door.php:258
+msgid "verified e-mail address changed"
+msgstr ""
+
+#: includes/class-admin-door.php:259
+msgid "correct code, but the pass could not be stored (code kept)"
+msgstr ""
+
+#: includes/class-admin-door.php:260
+msgid "one-click link used with a code: blocking paused 60 minutes"
+msgstr ""
+
+#: includes/class-admin-door.php:261
+msgid "one-click emergency link opened"
+msgstr ""
+
+#: includes/class-admin-door.php:263
+msgid "Recent events"
+msgstr ""
+
+#: includes/class-admin-door.php:263
+#: includes/class-admin.php:913
+msgid "Date"
+msgstr ""
+
+#: includes/class-admin-door.php:263
+msgid "Event"
+msgstr ""
+
+#: includes/class-admin-door.php:263
+msgid "Browser"
+msgstr ""
+
+#: includes/class-admin-door.php:273
+msgid "Who is told when the emergency sign-in is used"
+msgstr ""
+
+#: includes/class-admin-door.php:274
+msgid "An e-mail is sent every time the emergency page is opened, when a code is requested (with the address that was typed), when someone gets through, and when the page locks after wrong codes. Each e-mail gives the IP address, the browser and the time. It never contains the secret link or a code. The e-mails are sent after the page, so they never slow it down."
+msgstr ""
+
+#: includes/class-admin-door.php:276
+msgid "Recipients:"
+msgstr ""
+
+#: includes/class-admin-door.php:276
+msgid "none (no valid address)"
+msgstr ""
+
+#: includes/class-admin-door.php:277
+msgid "Every user with the Administrator role (read from Users; the site address under Settings → General only when no administrator has a valid address). When someone gets through, the verified emergency address is told too. Codes go only to the verified address."
+msgstr ""
+
+#: includes/class-admin-door.php:278
+msgid "Send a test notification"
+msgstr ""
+
+#: includes/class-admin-door.php:281
+msgid "How it works and what it does not do"
+msgstr ""
+
+#: includes/class-admin-door.php:282
+msgid "The page never logs you in by itself. After a correct code it lets your device (its IP address) through for 24 hours; you then log in on the normal WordPress login page with your user name and password, and any two-factor plugin still asks for its code."
+msgstr ""
+
+#: includes/class-admin-door.php:283
+msgid "If the site cannot detect visitor addresses (a broken proxy or CDN setting blocks everybody), the pass is stored in your browser instead, as a signed cookie, for 24 hours. A code is used up only after the pass was really stored."
+msgstr ""
+
+#: includes/class-admin-door.php:284
+msgid "E-mailed codes have 6 random digits, are valid for 10 minutes, work once and allow 5 tries. Each visitor gets an own code, so somebody else with the link cannot replace or use yours. At most one code a minute and 5 an hour are sent to one address, and 50 a day for the whole site; after that the page says so and backup codes still work."
+msgstr ""
+
+#: includes/class-admin-door.php:285
+msgid "After 10 wrong codes in one hour from one address, the page refuses codes from that address for one hour, and you are told by e-mail. Other addresses are not locked, so strangers cannot lock you out."
+msgstr ""
+
+#: includes/class-admin-door.php:286
+msgid "Server-level rules (nginx / Apache, from this plugin's server kit) let the secret link through and receive the 24-hour pass within about a minute. Firewall-level blocking (nftables / ipset) drops blocked addresses before the web server, so the link cannot reach the site from a blocked address: keep an allowed address or SSH access for that case."
+msgstr ""
+
+#: includes/class-admin-door.php:287
+msgid "The pass is for the device's IP address. People who share that address (an office network, a hotel, a mobile carrier) are let through too for those 24 hours: remove the address below once you have fixed your rules."
+msgstr ""
+
+#: includes/class-admin-door.php:288
+msgid "The secret link appears in your web server's access log, like every address that is opened. Keep the logs private; if they may have leaked, create a new link."
+msgstr ""
+
+#: includes/class-admin-door.php:289
+msgid "Your WordPress password is still your responsibility: the emergency sign-in gets you past the country and network rules, not past the login."
+msgstr ""
+
+#: includes/class-admin-door.php:302
+msgid "A 6-digit code was sent. Type it below within 10 minutes."
+msgstr ""
+
+#: includes/class-admin-door.php:314
+msgid "The e-mail address is verified. Emergency sign-in codes go only to this address (notices go to the administrators)."
+msgstr ""
+
+#: includes/class-admin-door.php:326
+msgid "The verified address was removed. No emergency e-mails are sent until you verify one again."
+msgstr ""
+
+#: includes/class-admin-door.php:338
+msgid "Your new secret link is shown below; the old one no longer works. Copy it and keep it safe."
+msgstr ""
+
+#: includes/class-admin-door.php:341
+#: includes/class-admin-door.php:357
+msgid "Note: the passes given before could not be removed (the database could not be read); they end by themselves within 24 hours. Remove them below if needed."
+msgstr ""
+
+#: includes/class-admin-door.php:355
+msgid "Your new backup codes are shown below. Save them now: they are shown only once."
+msgstr ""
+
+#: includes/class-admin-door.php:375
+#: includes/class-admin-door.php:381
+msgid "Removed."
+msgstr ""
+
+#. translators: %s: e-mail addresses
+#: includes/class-admin-door.php:394
+#, php-format
+msgid "A test notification was handed to WordPress for %s. Check those mailboxes (and spam)."
+msgstr ""
+
+#. translators: %s: e-mail addresses
+#: includes/class-admin-door.php:394
+#: includes/class-door.php:477
+msgid "WordPress could not send the e-mail. Configure e-mail sending (for example with an SMTP plugin) and try again."
+msgstr ""
+
+#: includes/class-admin-door.php:406
+msgid "Hidden."
+msgstr ""
+
+#: includes/class-admin-setup.php:107
+msgid "No IP database is installed yet (step 2)."
+msgstr ""
+
+#: includes/class-admin-setup.php:113
+msgid "Confirm that the detected IP address is yours (step 1). This makes sure the plugin sees real visitor addresses behind your proxy or CDN."
+msgstr ""
+
+#: includes/class-admin-setup.php:116
+msgid "Choose how the database provider is credited, as its license requires (step 2)."
+msgstr ""
+
+#: includes/class-admin-setup.php:145
+msgid "Three short steps. Blocking stays off until every step is done, and your own access is protected at each step."
+msgstr ""
+
+#: includes/class-admin-setup.php:148
+msgid "Before anything else: back up your site"
+msgstr ""
+
+#: includes/class-admin-setup.php:149
+msgid "Make a full backup of your WordPress installation before you turn blocking on (best: before you activate the plugin)."
+msgstr ""
+
+#: includes/class-admin-setup.php:151
+msgid "Full WordPress backup: all files (including wp-content and wp-config.php) and the database. Use your host's backup tool or a backup plugin."
+msgstr ""
+
+#: includes/class-admin-setup.php:152
+msgid "Server snapshot: if the site runs on a cloud server (for example AWS EC2 or Lightsail, Google Cloud, DigitalOcean, Azure), also take a snapshot of the server or its disk in the provider's console."
+msgstr ""
+
+#: includes/class-admin-setup.php:153
+msgid "A copy on your own computer: if you can, download the backup, so you still have it when the server or the hosting account cannot be reached."
+msgstr ""
+
+#: includes/class-admin-setup.php:157
+msgid "A wrong blocking rule can lock out your visitors or you. Trial mode and emergency login help, but a backup always takes you back to a working site."
+msgstr ""
+
+#: includes/class-admin-setup.php:160
+msgid "Step 1: Confirm your IP address"
+msgstr ""
+
+#: includes/class-admin-setup.php:161
+msgid "Your address as the plugin sees it"
+msgstr ""
+
+#: includes/class-admin-setup.php:162
+msgid "Connection comes from"
+msgstr ""
+
+#: includes/class-admin-setup.php:163
+msgid "Proxy setting"
+msgstr ""
+
+#: includes/class-admin-setup.php:167
+msgid "Compare with the address any \"what is my IP\" website shows you. If they differ, choose how your site is connected:"
+msgstr ""
+
+#: includes/class-admin-setup.php:170
+msgid "Directly (no proxy)"
+msgstr ""
+
+#: includes/class-admin-setup.php:171
+msgid "nginx or another proxy on this server"
+msgstr ""
+
+#: includes/class-admin-setup.php:172
+msgid "Cloudflare"
+msgstr ""
+
+#: includes/class-admin-setup.php:175
+msgid "(detected)"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin-setup.php:177
+#, php-format
+msgid "Load balancer or another setup? Use the <a href=\"%s\">IP detection</a> tab."
+msgstr ""
+
+#. translators: %s: IP
+#: includes/class-admin-setup.php:180
+#, php-format
+msgid "Yes, %s is my address"
+msgstr ""
+
+#: includes/class-admin-setup.php:185
+msgid "Step 2: Download the IP database"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin-setup.php:186
+#, php-format
+msgid "<a href=\"%s\">other sources</a>"
+msgstr ""
+
+#: includes/class-admin-setup.php:188
+msgid "Blocking by country and by network already works: the plugin includes two starter databases (DB-IP Lite, December 2026: countries and networks, both for IPv4 and IPv6). Download the database for current data; it is then kept up to date automatically."
+msgstr ""
+
+#: includes/class-admin-setup.php:191
+msgid "The file is downloaded from the provider only when you click the button, and is then kept up to date automatically."
+msgstr ""
+
+#: includes/class-admin-setup.php:194
+#: includes/class-admin-setup.php:342
+#: includes/class-admin-setup.php:393
+msgid "Download now"
+msgstr ""
+
+#: includes/class-admin-setup.php:202
+#: includes/class-admin.php:2783
+msgid "Installed."
+msgstr ""
+
+#: includes/class-admin-setup.php:207
+msgid "Credit for the data provider (required by its license)"
+msgstr ""
+
+#: includes/class-admin-setup.php:208
+msgid "Show the credit in a small line at the bottom of every page (most complete)"
+msgstr ""
+
+#: includes/class-admin-setup.php:209
+msgid "I credit the provider elsewhere on my site myself (for example on the privacy page with the shortcode [casnb_credit])"
+msgstr ""
+
+#: includes/class-admin-setup.php:210
+msgid "Credit text:"
+msgstr ""
+
+#: includes/class-admin-setup.php:219
+msgid "Nothing is added to your public pages unless you choose so here (WordPress.org guideline 10). IPtoASN is public domain and needs no credit."
+msgstr ""
+
+#: includes/class-admin-setup.php:220
+msgid "Save credit choice"
+msgstr ""
+
+#: includes/class-admin-setup.php:228
+msgid "Before you block anything: prepare emergency login"
+msgstr ""
+
+#: includes/class-admin-setup.php:229
+msgid "Verify your e-mail address, save your secret emergency link and write down your backup codes. If a rule ever blocks you, they get you back in without FTP or SSH."
+msgstr ""
+
+#: includes/class-admin-setup.php:230
+msgid "E-mail address verified"
+msgstr ""
+
+#: includes/class-admin-setup.php:230
+msgid "Secret link created"
+msgstr ""
+
+#: includes/class-admin-setup.php:230
+msgid "Backup codes created"
+msgstr ""
+
+#: includes/class-admin-setup.php:231
+msgid "Set up emergency login (3 minutes)"
+msgstr ""
+
+#: includes/class-admin-setup.php:236
+msgid "Step 3: Choose what to block and turn it on"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin-setup.php:237
+#, php-format
+msgid "Pick countries and networks on the <a href=\"%s\">Blocking rules</a> tab."
+msgstr ""
+
+#: includes/class-admin-setup.php:240
+msgid "Blocking cannot be turned on yet:"
+msgstr ""
+
+#: includes/class-admin-setup.php:246
+msgid "When you turn blocking on, you have 10 minutes to confirm that everything works. If you do not confirm (for example because you locked yourself out), the change is undone automatically."
+msgstr ""
+
+#: includes/class-admin-setup.php:249
+#: includes/class-admin.php:766
+msgid "Turn blocking on (10-minute trial)"
+msgstr ""
+
+#: includes/class-admin-setup.php:270
+msgid "Optional: a one-click emergency pause link"
+msgstr ""
+
+#: includes/class-admin-setup.php:270
+msgid "A second way back in, next to the secret link of Emergency login: with a backup code or an e-mailed code, it pauses all blocking for 60 minutes. You can skip it."
+msgstr ""
+
+#: includes/class-admin-setup.php:272
+msgid "Your one-click emergency link:"
+msgstr ""
+
+#: includes/class-admin-setup.php:273
+msgid "One-click emergency link"
+msgstr ""
+
+#: includes/class-admin-setup.php:274
+msgid "Copy it to your password manager or print it. It is shown only here, to administrators, and is never e-mailed. With a backup code or an e-mailed code it pauses blocking for 60 minutes; without a code it changes nothing. It works once."
+msgstr ""
+
+#: includes/class-admin-setup.php:276
+msgid "A one-click link exists but was made by an older version and cannot be shown. Click \"Refresh link\" to get one you can copy here."
+msgstr ""
+
+#: includes/class-admin-setup.php:278
+msgid "No one-click link yet. Click \"Create the link\" to make one; it appears here with a Copy button."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin-setup.php:281
+#, php-format
+msgid "The link needs a backup code or an e-mailed code, and you have neither yet. <a href=\"%s\">Set up Emergency login</a> first."
+msgstr ""
+
+#: includes/class-admin-setup.php:283
+msgid "Create the link"
+msgstr ""
+
+#: includes/class-admin-setup.php:301
+msgid "Country & ASN Block: please confirm the new rules."
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/class-admin-setup.php:303
+#, php-format
+msgid "If you do not confirm within %d minute, the previous rules come back automatically."
+msgid_plural "If you do not confirm within %d minutes, the previous rules come back automatically."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-setup.php:304
+msgid "Everything works: keep the new rules"
+msgstr ""
+
+#: includes/class-admin-setup.php:305
+msgid "Undo now"
+msgstr ""
+
+#: includes/class-admin-setup.php:309
+msgid "Country & ASN Block: unconfirmed rule changes were undone automatically."
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-admin-setup.php:317
+msgid "Country & ASN Block: nothing is really blocked."
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-admin-setup.php:317
+#, php-format
+msgid "Your address is detected as %s, which is this server's own address. Every visitor probably looks like the server, and the server is always allowed. Fix the proxy header on the IP detection tab."
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-admin-setup.php:317
+#: includes/class-admin.php:126
+msgid "IP detection"
+msgstr ""
+
+#: includes/class-admin-setup.php:321
+msgid "Country & ASN Block is not working correctly:"
+msgstr ""
+
+#: includes/class-admin-setup.php:321
+msgid "Fix it"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin-setup.php:325
+#, php-format
+msgid "<strong>Country & ASN Block 1.1 paused blocking</strong> because the automatic proxy-header mode was removed for security. <a href=\"%s\">Confirm your IP address in Setup</a> and turn blocking on again."
+msgstr ""
+
+#: includes/class-admin-setup.php:332
+msgid "Country & ASN Block: this site was using the data folder of another site."
+msgstr ""
+
+#: includes/class-admin-setup.php:332
+msgid "Country & ASN Block: the data folder could not be read any more."
+msgstr ""
+
+#: includes/class-admin-setup.php:334
+#: includes/class-installer.php:579
+msgid "another site"
+msgstr ""
+
+#. translators: 1: folder, 2: date, 3: address of the other site
+#: includes/class-admin-setup.php:336
+#, php-format
+msgid "Saved folder: %1$s (since %2$s). It was made by %3$s, usually the live site this copy (for example a staging site) was made from, so this site does not use it and will never delete it. This site now gets its own folder. Until new files are downloaded, the databases included in the plugin are used."
+msgstr ""
+
+#. translators: 1: folder, 2: date
+#: includes/class-admin-setup.php:339
+#, php-format
+msgid "Saved folder: %1$s (since %2$s). This happens after a server move, a restored backup or a new server rule (open_basedir, permissions). Until new files are downloaded, the databases included in the plugin are used."
+msgstr ""
+
+#: includes/class-admin-setup.php:342
+msgid "A new data folder was made. Download the database into it now."
+msgstr ""
+
+#: includes/class-admin-setup.php:348
+msgid "Country & ASN Block: your emergency backup codes were made by an older version."
+msgstr ""
+
+#: includes/class-admin-setup.php:348
+msgid "They work, but it is recommended to create new codes and save them."
+msgstr ""
+
+#: includes/class-admin-setup.php:348
+msgid "Create new codes"
+msgstr ""
+
+#: includes/class-admin-setup.php:358
+msgid "Country & ASN Block: the server firewall still reads the OLD block list."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin-setup.php:360
+#, php-format
+msgid "It last applied it at %s, after you clicked \"I updated the server\". Lists are no longer written there, so new protected (always allowed) addresses do not reach the firewall and you could be locked out. Update the server, or keep writing to the old path:"
+msgstr ""
+
+#: includes/class-admin-setup.php:363
+msgid "Keep writing to the old path"
+msgstr ""
+
+#: includes/class-admin-setup.php:374
+msgid "Country & ASN Block: this site now has a data folder of its own."
+msgstr ""
+
+#. translators: 1: new folder, 2: old folder
+#: includes/class-admin-setup.php:376
+#, php-format
+msgid "The databases were copied to %1$s. The old folder %2$s was made by an older version of the plugin, which could share it with a copy of this site (for example a staging site). It was not changed and is never deleted automatically."
+msgstr ""
+
+#. translators: %s: site addresses
+#: includes/class-admin-setup.php:379
+#, php-format
+msgid "It was also used by: %s. Leave it while that site still runs an older version."
+msgstr ""
+
+#: includes/class-admin-setup.php:383
+msgid "Do not delete it yet: your server's block list timer still reads it (see the red notice)."
+msgstr ""
+
+#: includes/class-admin-setup.php:385
+msgid "When no site uses it any more, you can delete it yourself (its owner.txt lists the sites that used it)."
+msgstr ""
+
+#: includes/class-admin-setup.php:393
+msgid "Country & ASN Block: your network (ASN) rules are not active yet."
+msgstr ""
+
+#: includes/class-admin-setup.php:393
+msgid "The installed database has countries only. Download a database with networks (for example DB-IP Lite, the default) to use network rules."
+msgstr ""
+
+#: includes/class-admin-setup.php:398
+msgid "(no visitor address detected)"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-admin-setup.php:401
+#, php-format
+msgid "(connection address %s)"
+msgstr ""
+
+#: includes/class-admin-setup.php:403
+msgid "Country & ASN Block: the one-click emergency link was used"
+msgstr ""
+
+#. translators: 1: date, 2: IP address, 3: time
+#: includes/class-admin-setup.php:406
+#, php-format
+msgid "on %1$s from %2$s, with a code. Blocking was paused until %3$s and then resumed by itself. If this was not you, change your passwords, refresh the one-click link and create new backup codes."
+msgstr ""
+
+#. translators: 1: date, 2: IP address
+#: includes/class-admin-setup.php:409
+#, php-format
+msgid "on %1$s from %2$s (version 1.2.0 or older: blocking was turned off). If this was not you, change your passwords. Turn blocking on again on the Overview tab."
+msgstr ""
+
+#: includes/class-admin-setup.php:417
+msgid "Country & ASN Block: your old emergency link no longer works"
+msgstr ""
+
+#: includes/class-admin-setup.php:417
+msgid "Links e-mailed by version 1.2.0 or older turned blocking off without any code, so anybody who saw the e-mail could switch your protection off. If you want a one-click link again, make a new one on the Lock-out safety tab and copy it from there: it asks for a backup code or an e-mailed code and only pauses blocking for 60 minutes. The emergency sign-in page with backup codes is the main way in."
+msgstr ""
+
+#: includes/class-admin-setup.php:418
+msgid "Get a new one-click link (Lock-out safety)"
+msgstr ""
+
+#: includes/class-admin-setup.php:426
+msgid "Country & ASN Block: the database update failed"
+msgstr ""
+
+#. translators: 1: date of the failed attempt, 2: date of the last successful update
+#: includes/class-admin-setup.php:428
+#, php-format
+msgid "Last attempt: %1$s (failed). Last successful update: %2$s."
+msgstr ""
+
+#: includes/class-admin-setup.php:429
+msgid "Open the Database tab"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin-setup.php:432
+#, php-format
+msgid "Important: if the update keeps failing, the MaxMind database will be removed on %s (30 days after the last successful update), because the MaxMind GeoLite license does not allow using an older copy. From that day nothing is blocked until a download succeeds."
+msgstr ""
+
+#: includes/class-admin-setup.php:434
+msgid "The installed database keeps working meanwhile; it only gets older. DB-IP, IPtoASN and IPinfo data is not removed automatically."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin-setup.php:442
+#, php-format
+msgid "Country & ASN Block: the daily update job last ran on %s. WP-Cron may be switched off on this site. The Database tab shows a server cron line that fixes this."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin-setup.php:445
+#, php-format
+msgid "<strong>Country & ASN Block:</strong> the MaxMind database could not be updated for 30 days and was deleted, as the GeoLite license requires. Blocking is paused. <a href=\"%s\">Download it again</a>."
+msgstr ""
+
+#: includes/class-admin-setup.php:463
+msgid "IP detection still has a problem; fix it first."
+msgstr ""
+
+#: includes/class-admin-setup.php:468
+msgid "IP detection confirmed. Your address was added to the allow list."
+msgstr ""
+
+#: includes/class-admin-setup.php:510
+msgid "Proxy settings updated. Check the detected address, then confirm it."
+msgstr ""
+
+#: includes/class-admin-setup.php:528
+msgid "The block list is written to the old path again and was brought up to date now. Update the server when you can."
+msgstr ""
+
+#: includes/class-admin-setup.php:542
+msgid "That folder is not an unused copy of this site; nothing was deleted."
+msgstr ""
+
+#. translators: %s: folder
+#: includes/class-admin-setup.php:546
+#, php-format
+msgid "Deleted %s."
+msgstr ""
+
+#. translators: %s: folder
+#: includes/class-admin-setup.php:546
+msgid "The folder could not be deleted (permissions). Delete it by hand."
+msgstr ""
+
+#: includes/class-admin-setup.php:561
+msgid "Server update needed: the firewall still reads the old block list"
+msgstr ""
+
+#: includes/class-admin-setup.php:565
+msgid "Your protected (always allowed) IP addresses reach the server firewall only through this list. Update the path on the server so you cannot be locked out."
+msgstr ""
+
+#: includes/class-admin-setup.php:565
+msgid "Show me how"
+msgstr ""
+
+#: includes/class-admin-setup.php:574
+msgid "Your data folder moved during an update, but the server-level firewall still reads the block list from the old folder. Run the three steps below on the server, then confirm at the end of the steps. Until then, every list is also written to the old folder (when it is still there), so blocking and your protected addresses keep working."
+msgstr ""
+
+#: includes/class-admin-setup.php:575
+msgid "Server reads now"
+msgstr ""
+
+#: includes/class-admin-setup.php:576
+msgid "Set it to"
+msgstr ""
+
+#: includes/class-admin-setup.php:577
+msgid "Why this matters (lock-out protection)"
+msgstr ""
+
+#: includes/class-admin-setup.php:578
+msgid "The firewall blocks visitors before WordPress runs, so being logged in or using the emergency link will not get you through. Your protected addresses (administrator IPs, allow list, this server's own IPs) reach the firewall only through this list."
+msgstr ""
+
+#: includes/class-admin-setup.php:579
+msgid "A <strong>new</strong> protected address (for example a new home or office IP before you travel) is let through only after the server reads the new list. Otherwise you can be locked out."
+msgstr ""
+
+#: includes/class-admin-setup.php:580
+msgid "An <strong>old</strong> address you removed from the protected list stays protected until the server reads the new list."
+msgstr ""
+
+#: includes/class-admin-setup.php:581
+msgid "Server commands (SSH, with sudo)"
+msgstr ""
+
+#: includes/class-admin-setup.php:582
+msgid "Point the service at the new file."
+msgstr ""
+
+#: includes/class-admin-setup.php:582
+#: includes/class-admin-setup.php:586
+msgid "Run:"
+msgstr ""
+
+#: includes/class-admin-setup.php:583
+msgid "Step 1 command"
+msgstr ""
+
+#: includes/class-admin-setup.php:584
+msgid "In the editor, change only the path in the line Environment=CASNB_SRC=… and keep every other line (for example CASNB_FW=none behind Cloudflare). If the file is empty, paste these two lines. Save and close."
+msgstr ""
+
+#: includes/class-admin-setup.php:585
+msgid "Step 1 lines"
+msgstr ""
+
+#: includes/class-admin-setup.php:586
+msgid "Watch the new file instead of the old one."
+msgstr ""
+
+#: includes/class-admin-setup.php:587
+msgid "Step 2 command"
+msgstr ""
+
+#: includes/class-admin-setup.php:588
+msgid "Replace the PathChanged lines with these two lines and keep any other line. If the file is empty, paste all three lines. Save and close."
+msgstr ""
+
+#: includes/class-admin-setup.php:589
+msgid "Step 2 lines"
+msgstr ""
+
+#: includes/class-admin-setup.php:590
+msgid "Keep the empty <code>PathChanged=</code> line. It clears the old path."
+msgstr ""
+
+#: includes/class-admin-setup.php:591
+msgid "Reload and apply now."
+msgstr ""
+
+#: includes/class-admin-setup.php:592
+msgid "Step 3 commands"
+msgstr ""
+
+#: includes/class-admin-setup.php:593
+msgid "Check that the log shows no errors, that CASNB_SRC shows the new path and that CASNB_FW (if you set it) still has your value."
+msgstr ""
+
+#: includes/class-admin-setup.php:598
+msgid "I ran the three steps on the server"
+msgstr ""
+
+#: includes/class-admin-setup.php:599
+msgid "I updated the server"
+msgstr ""
+
+#. translators: %s: link to the Server level tab
+#: includes/class-admin-setup.php:601
+#, php-format
+msgid "The plugin refuses this while the server's receipt shows it still reads the old path. After you click, lists are written only to the new folder. Then open %s and check that \"Last applied by the server\" shows the new path. Only then delete the old folder."
+msgstr ""
+
+#. translators: %s: link to the Server level tab
+#: includes/class-admin-setup.php:601
+msgid "Server level"
+msgstr ""
+
+#: includes/class-admin-setup.php:603
+msgid "Open \"Server commands\" above for the steps; the confirmation is at their end."
+msgstr ""
+
+#. translators: %s: block name
+#: includes/class-admin-setup.php:616
+#, php-format
+msgid "Copy: %s"
+msgstr ""
+
+#. translators: %s: block name
+#: includes/class-admin-setup.php:616
+#: includes/class-admin.php:1664
+msgid "Copy"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin-setup.php:633
+#, php-format
+msgid "Not saved: the server applied the OLD path at %s. Run step 3 on the server, wait a minute and try again."
+msgstr ""
+
+#: includes/class-admin-setup.php:636
+msgid "Not saved: tick \"I ran the three steps on the server\" first."
+msgstr ""
+
+#: includes/class-admin-setup.php:645
+msgid "Saved. The block list is now written only to the new path. Check below that the server applied it (\"Last applied by the server\")."
+msgstr ""
+
+#: includes/class-admin-setup.php:661
+msgid "Notice hidden. The old folder is still listed on the Database tab."
+msgstr ""
+
+#: includes/class-admin-setup.php:674
+msgid "Credit choice saved."
+msgstr ""
+
+#: includes/class-admin-setup.php:686
+msgid "New rules confirmed."
+msgstr ""
+
+#: includes/class-admin-setup.php:699
+msgid "The previous rules are back."
+msgstr ""
+
+#: includes/class-admin-setup.php:712
+msgid "New one-click emergency link created; the old one no longer works. Copy it from the field below."
+msgstr ""
+
+#: includes/class-admin-setup.php:725
+msgid "Address removed."
+msgstr ""
+
+#: includes/class-admin-setup.php:739
+msgid "Unknown list."
+msgstr ""
+
+#. translators: %d: number of networks
+#: includes/class-admin-setup.php:757
+#, php-format
+msgid "%d networks added to \"Always allow these ASNs\"."
+msgstr ""
+
+#. translators: %d: number of networks
+#: includes/class-admin-setup.php:759
+#, php-format
+msgid "%d networks added to the blocked list."
+msgstr ""
+
+#: includes/class-admin-setup.php:770
+#: includes/class-admin.php:2734
+msgid "Permission denied."
+msgstr ""
+
+#. translators: 1: number of entries, 2: the entries
+#: includes/class-admin.php:61
+#, php-format
+msgid "%1$d network entry was not understood and was not saved: %2$s. Use AS13335, ASN 13335 or 13335 (1 to 4294967295)."
+msgid_plural "%1$d network entries were not understood and were not saved: %2$s. Use AS13335, ASN 13335 or 13335 (1 to 4294967295)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of lines, 2: the lines
+#: includes/class-admin.php:66
+#, php-format
+msgid "Allow list: %1$d line was refused: %2$s. Only valid addresses or ranges are accepted, no range wider than /8 (IPv4) or /16 (IPv6), and all ranges together may cover at most half of all addresses, so that one line cannot switch all blocking off."
+msgid_plural "Allow list: %1$d lines were refused: %2$s. Only valid addresses or ranges are accepted, no range wider than /8 (IPv4) or /16 (IPv6), and all ranges together may cover at most half of all addresses, so that one line cannot switch all blocking off."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of ranges, 2: the ranges
+#: includes/class-admin.php:71
+#, php-format
+msgid "Blocked ranges: %1$d range was refused (wider than /8 for IPv4 or /16 for IPv6, or a private range): %2$s."
+msgid_plural "Blocked ranges: %1$d ranges were refused (wider than /8 for IPv4 or /16 for IPv6, or private ranges): %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:119
+msgid "Setup"
+msgstr ""
+
+#: includes/class-admin.php:120
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin.php:121
+msgid "Blocking rules"
+msgstr ""
+
+#: includes/class-admin.php:122
+msgid "Lists & export"
+msgstr ""
+
+#: includes/class-admin.php:123
+msgid "Lock-out safety"
+msgstr ""
+
+#: includes/class-admin.php:124
+msgid "Emergency login"
+msgstr ""
+
+#: includes/class-admin.php:125
+#: includes/class-admin.php:247
+msgid "Database"
+msgstr ""
+
+#: includes/class-admin.php:127
+msgid "Server level (advanced)"
+msgstr ""
+
+#: includes/class-admin.php:128
+msgid "Server check"
+msgstr ""
+
+#: includes/class-admin.php:129
+msgid "Messages"
+msgstr ""
+
+#: includes/class-admin.php:130
+msgid "Help & legal"
+msgstr ""
+
+#: includes/class-admin.php:146
+msgid "Country Block"
+msgstr ""
+
+#: includes/class-admin.php:172
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:220
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/class-admin.php:221
+msgid "Added. Click \"Save changes\" to apply."
+msgstr ""
+
+#. translators: 1: part number, 2: total parts
+#: includes/class-admin.php:223
+#, php-format
+msgid "Uploading… part %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of selected countries
+#: includes/class-admin.php:225
+#, php-format
+msgid "%d selected"
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "Type more to narrow down to one country."
+msgstr ""
+
+#: includes/class-admin.php:227
+msgid "No country matches."
+msgstr ""
+
+#. translators: 1: rows shown, 2: total rows
+#: includes/class-admin.php:229
+#, php-format
+msgid "%1$d of %2$d shown"
+msgstr ""
+
+#: includes/class-admin.php:230
+msgid "Would be blocked:"
+msgstr ""
+
+#: includes/class-admin.php:231
+msgid "Allowed:"
+msgstr ""
+
+#: includes/class-admin.php:232
+msgid "IP"
+msgstr ""
+
+#: includes/class-admin.php:232
+msgid "ASN"
+msgstr ""
+
+#: includes/class-admin.php:232
+#: includes/class-admin.php:784
+msgid "Network"
+msgstr ""
+
+#: includes/class-admin.php:232
+#: includes/class-admin.php:250
+#: includes/class-admin.php:785
+#: includes/class-admin.php:1156
+#: includes/class-admin.php:1477
+msgid "Country"
+msgstr ""
+
+#: includes/class-admin.php:232
+msgid "Decision"
+msgstr ""
+
+#: includes/class-admin.php:233
+msgid "Uploading…"
+msgstr ""
+
+#: includes/class-admin.php:234
+msgid "Verifying and installing…"
+msgstr ""
+
+#: includes/class-admin.php:235
+msgid "Installed. Reloading…"
+msgstr ""
+
+#: includes/class-admin.php:236
+msgid "Upload failed:"
+msgstr ""
+
+#: includes/class-admin.php:237
+msgid "Choose a file first."
+msgstr ""
+
+#: includes/class-admin.php:239
+msgid "Lookup failed."
+msgstr ""
+
+#: includes/class-admin.php:240
+msgid "No ASN found for this IP in the installed database."
+msgstr ""
+
+#: includes/class-admin.php:241
+msgid "selected"
+msgstr ""
+
+#: includes/class-admin.php:242
+msgid "No countries selected yet."
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-admin.php:243
+#: includes/class-admin.php:709
+msgid "Add"
+msgstr ""
+
+#: includes/class-admin.php:244
+msgid "No network found. Install a database with ASN data first, or try another name."
+msgstr ""
+
+#: includes/class-admin.php:245
+msgid "Copied"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:248
+#: includes/class-admin.php:1131
+#: includes/class-admin.php:1139
+msgid "ASN number"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:249
+#: includes/class-admin.php:1131
+#: includes/class-admin.php:1139
+msgid "ASN name"
+msgstr ""
+
+#: includes/class-admin.php:251
+msgid "Range in the database"
+msgstr ""
+
+#: includes/class-admin.php:252
+msgid "not found"
+msgstr ""
+
+#: includes/class-admin.php:253
+msgid "Used for the decision:"
+msgstr ""
+
+#: includes/class-admin.php:254
+msgid "Highlighted cells: the databases disagree."
+msgstr ""
+
+#: includes/class-admin.php:272
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-admin.php:295
+msgid "IP data:"
+msgstr ""
+
+#: includes/class-admin.php:295
+#: includes/class-admin.php:1377
+#: includes/class-plugin-details.php:242
+msgid "License:"
+msgstr ""
+
+#: includes/class-admin.php:295
+msgid "Provided \"as is\", use at your own risk."
+msgstr ""
+
+#: includes/class-admin.php:300
+msgid "Plugin sections"
+msgstr ""
+
+#. translators: 1: number, 2: title of the newest message
+#: includes/class-admin.php:371
+#, php-format
+msgid "%1$d new message from the plugin developer: \"%2$s\"."
+msgid_plural "%1$d new messages from the plugin developer, the newest: \"%2$s\"."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number, 2: title of the newest message
+#: includes/class-admin.php:371
+msgid "Read"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:374
+#, php-format
+msgid "Setup is not finished yet. <a href=\"%s\">Continue the 3-step setup</a>."
+msgstr ""
+
+#. translators: %d: number of notices
+#: includes/class-admin.php:417
+#, php-format
+msgid "%d notice"
+msgid_plural "%d notices"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of notices
+#: includes/class-admin.php:417
+#, php-format
+msgid "%d thing needs your attention"
+msgid_plural "%d things need your attention"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of folded notices
+#: includes/class-admin.php:425
+#, php-format
+msgid "Show %d more"
+msgid_plural "Show %d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of folded notices
+#: includes/class-admin.php:425
+msgid "Show less"
+msgstr ""
+
+#: includes/class-admin.php:476
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin.php:505
+msgid "Cloudflare: blocks people using Cloudflare WARP / the 1.1.1.1 app and Cloudflare Workers. If your site is behind Cloudflare and IP detection is not set to Cloudflare, it blocks every visitor."
+msgstr ""
+
+#: includes/class-admin.php:506
+msgid "Amazon (AWS): many payment, webhook, monitoring and e-mail services (for example Stripe and uptime monitors) call your site from here."
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "Google: blocks Googlebot (your pages drop out of Google Search), Google Ads checks and Google Cloud."
+msgstr ""
+
+#: includes/class-admin.php:510
+msgid "Google Cloud: Google services and many tools hosted there."
+msgstr ""
+
+#: includes/class-admin.php:511
+msgid "Microsoft: blocks Bingbot (Bing and the search behind many AI assistants), Outlook link checks and Azure."
+msgstr ""
+
+#: includes/class-admin.php:514
+msgid "Meta: link previews on Facebook, Instagram and WhatsApp stop working."
+msgstr ""
+
+#: includes/class-admin.php:515
+msgid "Apple: Applebot (Siri and Spotlight suggestions) and some iCloud Private Relay users."
+msgstr ""
+
+#: includes/class-admin.php:516
+msgid "Fastly: a CDN in front of many services."
+msgstr ""
+
+#: includes/class-admin.php:517
+msgid "Akamai: a CDN in front of many services, and some iCloud Private Relay users."
+msgstr ""
+
+#: includes/class-admin.php:530
+msgid "Search…"
+msgstr ""
+
+#: includes/class-admin.php:530
+msgid "Search the list"
+msgstr ""
+
+#: includes/class-admin.php:531
+msgid "Download as CSV:"
+msgstr ""
+
+#. translators: %d: number of rows
+#: includes/class-admin.php:560
+#, php-format
+msgid "%d entry. Click a column title to sort; click again to reverse. 10 rows are visible, scroll inside the table for more."
+msgid_plural "%d entries. Click a column title to sort; click again to reverse. 10 rows are visible, scroll inside the table for more."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:562
+msgid "Scrollable list"
+msgstr ""
+
+#: includes/class-admin.php:563
+msgid "Select all"
+msgstr ""
+
+#: includes/class-admin.php:564
+msgid "Date added"
+msgstr ""
+
+#: includes/class-admin.php:593
+msgid "before 1.2.0"
+msgstr ""
+
+#: includes/class-admin.php:599
+msgid "Remove selected from rules"
+msgstr ""
+
+#: includes/class-admin.php:599
+msgid "Remove the selected items from your rules? In allow-only mode, removing a country blocks it."
+msgstr ""
+
+#: includes/class-admin.php:668
+msgid "Search countries by name or code…"
+msgstr ""
+
+#: includes/class-admin.php:668
+msgid "Search countries"
+msgstr ""
+
+#: includes/class-admin.php:669
+#: includes/class-admin.php:1268
+msgid "Protected countries"
+msgstr ""
+
+#: includes/class-admin.php:669
+#: includes/class-admin.php:988
+#: includes/class-help.php:89
+msgid "Countries"
+msgstr ""
+
+#. translators: %d: ASN
+#: includes/class-admin.php:701
+#, php-format
+msgid "Remove AS%d"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-admin.php:709
+#, php-format
+msgid "Add to: %s"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-admin.php:710
+msgid "or find the ASN of an IP:"
+msgstr ""
+
+#: includes/class-admin.php:711
+msgid "IP address to look up"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-admin.php:712
+#, php-format
+msgid "Look up the IP and add its ASN to: %s"
+msgstr ""
+
+#. translators: %s: field label
+#: includes/class-admin.php:712
+msgid "Look up & add"
+msgstr ""
+
+#: includes/class-admin.php:742
+msgid "Protection"
+msgstr ""
+
+#: includes/class-admin.php:744
+msgid "Disabled by CASNB_DISABLE in wp-config.php"
+msgstr ""
+
+#: includes/class-admin.php:747
+msgid "Nothing is blocked"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:748
+#, php-format
+msgid "The \"Always allow\" list covers more than half of all addresses, so it overrides every block rule. <a href=\"%s\">Remove the wide ranges</a>."
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Blocking is PAUSED"
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Blocking is ON"
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Blocking is OFF"
+msgstr ""
+
+#: includes/class-admin.php:754
+msgid "The update to 1.2.1 removed entries that the stricter checks no longer accept:"
+msgstr ""
+
+#. translators: %d: number of countries
+#: includes/class-admin.php:758
+#, php-format
+msgid "%d country"
+msgid_plural "%d countries"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of countries
+#: includes/class-admin.php:758
+msgid "allow-only mode"
+msgstr ""
+
+#. translators: %d: number of countries
+#: includes/class-admin.php:758
+msgid "block mode"
+msgstr ""
+
+#. translators: %d: number of ASNs
+#: includes/class-admin.php:760
+#, php-format
+msgid "%d blocked ASN"
+msgid_plural "%d blocked ASNs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:761
+msgid "Scope: login, XML-RPC, REST API and admin only"
+msgstr ""
+
+#: includes/class-admin.php:761
+msgid "Scope: the whole site"
+msgstr ""
+
+#: includes/class-admin.php:766
+msgid "Turn blocking off"
+msgstr ""
+
+#: includes/class-admin.php:780
+msgid "Your connection"
+msgstr ""
+
+#: includes/class-admin.php:782
+#: includes/class-admin.php:1515
+msgid "IP address"
+msgstr ""
+
+#: includes/class-admin.php:788
+msgid "With the current rules"
+msgstr ""
+
+#: includes/class-admin.php:788
+msgid "You would be BLOCKED"
+msgstr ""
+
+#: includes/class-admin.php:788
+msgid "You are allowed"
+msgstr ""
+
+#: includes/class-admin.php:792
+msgid "Add my IP to the allow list"
+msgstr ""
+
+#: includes/class-admin.php:798
+msgid "IP database"
+msgstr ""
+
+#: includes/class-admin.php:799
+msgid "Installed and working"
+msgstr ""
+
+#: includes/class-admin.php:799
+msgid "Not installed"
+msgstr ""
+
+#: includes/class-admin.php:801
+msgid "No IP database yet. Download one (free, takes under a minute) before anything can be blocked."
+msgstr ""
+
+#. translators: 1: role, 2: date
+#: includes/class-admin.php:806
+#, php-format
+msgid "%1$s: built %2$s"
+msgstr ""
+
+#: includes/class-admin.php:812
+msgid "Download the latest database"
+msgstr ""
+
+#: includes/class-admin.php:825
+msgid "Test an IP address"
+msgstr ""
+
+#: includes/class-admin.php:851
+msgid "Blocked requests, last 7 days"
+msgstr ""
+
+#: includes/class-admin.php:853
+msgid "Counting is turned off (Blocking rules tab)."
+msgstr ""
+
+#: includes/class-admin.php:859
+msgid "No blocked requests yet."
+msgstr ""
+
+#. translators: %s: number
+#: includes/class-admin.php:864
+#, php-format
+msgid "%s blocked"
+msgstr ""
+
+#: includes/class-admin.php:865
+msgid "Day (UTC)"
+msgstr ""
+
+#: includes/class-admin.php:865
+msgid "Blocked"
+msgstr ""
+
+#: includes/class-admin.php:870
+msgid "Top countries"
+msgstr ""
+
+#: includes/class-admin.php:872
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-admin.php:874
+msgid "Top networks"
+msgstr ""
+
+#: includes/class-admin.php:879
+msgid "A country or network you did not expect here can mean a false positive. Test an address below to see which rule applies."
+msgstr ""
+
+#: includes/class-admin.php:889
+msgid "Why was someone blocked?"
+msgstr ""
+
+#: includes/class-admin.php:891
+msgid "Blocked visitors see only that access is blocked. If someone tells you he is blocked, ask for his IP address (any \"what is my IP\" website shows it) and type it in \"Test an IP address\" above. Each block is also written to the error log with a reference (CAB-…); paste one here to see the country, the network and the rule."
+msgstr ""
+
+#: includes/class-admin.php:897
+msgid "Reference (CAB-…)"
+msgstr ""
+
+#: includes/class-admin.php:898
+msgid "Their IP address (optional, to confirm)"
+msgstr ""
+
+#: includes/class-admin.php:899
+msgid "Decode"
+msgstr ""
+
+#: includes/class-admin.php:903
+msgid "This is not a valid reference."
+msgstr ""
+
+#: includes/class-admin.php:914
+msgid "Rule"
+msgstr ""
+
+#: includes/class-admin.php:915
+msgid "Country / network"
+msgstr ""
+
+#: includes/class-admin.php:918
+msgid "IP matches"
+msgstr ""
+
+#: includes/class-admin.php:918
+msgid "Yes"
+msgstr ""
+
+#: includes/class-admin.php:918
+msgid "No"
+msgstr ""
+
+#: includes/class-admin.php:920
+msgid "To let this visitor in: add their IP to the allow list, or their network to \"Always allow these ASNs\"."
+msgstr ""
+
+#: includes/class-admin.php:941
+msgid "Pause blocking"
+msgstr ""
+
+#: includes/class-admin.php:941
+msgid "The plugin stays active and keeps your rules; nothing is blocked until the pause ends. Useful while you test, or while a service that you blocked by mistake must reach the site."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin.php:944
+#, php-format
+msgid "Paused until %s."
+msgstr ""
+
+#: includes/class-admin.php:945
+msgid "Resume blocking now"
+msgstr ""
+
+#: includes/class-admin.php:948
+msgid "Pause 1 hour"
+msgstr ""
+
+#: includes/class-admin.php:949
+msgid "Pause 6 hours"
+msgstr ""
+
+#: includes/class-admin.php:950
+msgid "Pause 24 hours"
+msgstr ""
+
+#: includes/class-admin.php:968
+msgid "General"
+msgstr ""
+
+#: includes/class-admin.php:969
+msgid "Turn on blocking for this site"
+msgstr ""
+
+#: includes/class-admin.php:969
+msgid "Applies to requests that reach WordPress on this site. For whole-server blocking see the Server level tab."
+msgstr ""
+
+#: includes/class-admin.php:970
+msgid "Where to block"
+msgstr ""
+
+#: includes/class-admin.php:972
+msgid "The whole site (front end, admin, REST API, login)"
+msgstr ""
+
+#: includes/class-admin.php:973
+msgid "Only login, XML-RPC, the REST API and the admin area (stops brute-force bots, keeps the site public)"
+msgstr ""
+
+#. translators: %s: login address
+#: includes/class-admin.php:982
+#, php-format
+msgid "Your login page has another address (%s, set by a plugin or setting). It is protected too: blocked visitors get the block page there, and every password check from a blocked address is refused."
+msgstr ""
+
+#: includes/class-admin.php:984
+msgid "Never block SSL certificate checks (recommended)"
+msgstr ""
+
+#: includes/class-admin.php:984
+msgid "Let's Encrypt, ZeroSSL, Sectigo and DigiCert check your domain from several countries and cloud networks (for example Amazon AWS in the USA, Sweden and Singapore) and publish no fixed address list. With this on, only the two folders they read, /.well-known/acme-challenge/ and /.well-known/pki-validation/, stay open for everybody; nothing else."
+msgstr ""
+
+#: includes/class-admin.php:989
+msgid "Mode"
+msgstr ""
+
+#: includes/class-admin.php:990
+msgid "Block the selected countries"
+msgstr ""
+
+#: includes/class-admin.php:991
+msgid "Allow ONLY the selected countries (block every other country)"
+msgstr ""
+
+#: includes/class-admin.php:992
+msgid "Careful: allow-only mode also blocks search engines, payment callbacks (Stripe, PayPal) and monitoring services from every country you do not list. Add their networks under \"Always allow these ASNs\", or use \"Where to block: Only login\" instead."
+msgstr ""
+
+#: includes/class-admin.php:995
+msgid "Protected countries (Lock-out safety tab) are never blocked as a country, whatever you select here. Your own country is added there when you save country rules."
+msgstr ""
+
+#: includes/class-admin.php:998
+msgid "Networks (ASN)"
+msgstr ""
+
+#. translators: %s: anchor
+#: includes/class-admin.php:999
+#, php-format
+msgid "Ready-made lists (cloud providers to block, search engines and social networks to allow) are at the <a href=\"%s\">bottom of this page</a>."
+msgstr ""
+
+#. translators: 1: ASN, 2: network name, 3: IP
+#: includes/class-admin.php:1006
+#, php-format
+msgid "Warning: AS%1$d (%2$s) is your own network. Only your current IP %3$s is allowed. If your IP changes (home or mobile internet), you will be locked out. Add the network to \"Always allow these ASNs\" or remove it from the blocked list."
+msgstr ""
+
+#: includes/class-admin.php:1016
+msgid "You block networks that well-known services use. Check that this is what you want:"
+msgstr ""
+
+#: includes/class-admin.php:1020
+msgid "If you need one of these services, remove the network here or add it to \"Always allow these ASNs\". The Help tab lists who needs to reach your site."
+msgstr ""
+
+#: includes/class-admin.php:1022
+msgid "Blocked ASNs"
+msgstr ""
+
+#: includes/class-admin.php:1023
+msgid "An ASN identifies a network operator: a hosting company, a mobile carrier, a cloud. Blocking an ASN blocks all of its addresses in every country."
+msgstr ""
+
+#: includes/class-admin.php:1024
+msgid "ASNs to block"
+msgstr ""
+
+#: includes/class-admin.php:1025
+msgid "Find a network by company name"
+msgstr ""
+
+#: includes/class-admin.php:1025
+msgid "e.g. hetzner, amazon, ovh"
+msgstr ""
+
+#: includes/class-admin.php:1026
+msgid "Always allow these ASNs"
+msgstr ""
+
+#: includes/class-admin.php:1027
+msgid "Never blocked, even when their country is blocked. Useful for your CDN, uptime monitor, payment provider or search engines."
+msgstr ""
+
+#: includes/class-admin.php:1028
+msgid "ASNs to always allow"
+msgstr ""
+
+#: includes/class-admin.php:1029
+msgid "Tip: type or paste AS13335, ASN 13335 or 13335 (any letter case), or a whole list separated by commas, spaces, semicolons or new lines. Anything else is not saved and is listed after saving as not understood, so a typo never blocks another network. Everything that is not a number is ignored."
+msgstr ""
+
+#: includes/class-admin.php:1030
+msgid "Blocked IP ranges (optional)"
+msgstr ""
+
+#: includes/class-admin.php:1031
+msgid "One IPv4 / IPv6 address or CIDR range per line, text after # is a note. Use it for ranges that share a network with good services, for example the published address lists of AI crawlers, or the addresses of one attacker. Ranges wider than /8 (IPv4) or /16 (IPv6) and private addresses are ignored."
+msgstr ""
+
+#: includes/class-admin.php:1035
+msgid "Unknown visitors and the block page"
+msgstr ""
+
+#: includes/class-admin.php:1036
+msgid "Visitors whose IP is not in the database"
+msgstr ""
+
+#: includes/class-admin.php:1037
+msgid "Allow (recommended)"
+msgstr ""
+
+#: includes/class-admin.php:1038
+msgid "Block"
+msgstr ""
+
+#: includes/class-admin.php:1039
+msgid "Response code for blocked visitors (403 is right for most sites)"
+msgstr ""
+
+#: includes/class-admin.php:1051
+msgid "Block page title"
+msgstr ""
+
+#: includes/class-admin.php:1052
+msgid "Message shown to blocked visitors"
+msgstr ""
+
+#: includes/class-admin.php:1053
+msgid "How blocked people can reach you (e-mail address or URL, optional)"
+msgstr ""
+
+#: includes/class-admin.php:1054
+msgid "Empty fields use a built-in text in your site language (English, Hebrew, Arabic, Russian, French, German, Spanish). The page is right-to-left for Hebrew and Arabic sites and shows a reference you can decode on the Overview tab."
+msgstr ""
+
+#: includes/class-admin.php:1055
+msgid "Count blocked requests per day, country and network (no IP addresses are stored)"
+msgstr ""
+
+#: includes/class-admin.php:1056
+msgid "Write each blocked request to the server's error log"
+msgstr ""
+
+#: includes/class-admin.php:1056
+msgid "One line per block in the PHP error log (with Apache mod_php: the Apache error log; with PHP-FPM: the PHP-FPM log or the file set in php.ini error_log), for example: \"Country & ASN Block: blocked 1.0.1.1 - reason: blocked country (country rule) - country CN (China) - network AS4134 (CHINANET) - ref CAB-…\". The line holds the visitor's IP address; turn it off if your logs must not contain IP addresses, or during very large attacks to keep the log small."
+msgstr ""
+
+#: includes/class-admin.php:1062
+msgid "Ready-made network lists"
+msgstr ""
+
+#: includes/class-admin.php:1063
+msgid "One click adds the whole list. You can remove single networks afterwards. Numbers checked in December 2026; networks change, so check them from time to time."
+msgstr ""
+
+#. translators: %s: list name
+#: includes/class-admin.php:1070
+#, php-format
+msgid "Add to \"Always allow\": %s"
+msgstr ""
+
+#. translators: %s: list name
+#: includes/class-admin.php:1072
+#, php-format
+msgid "Add to blocked networks: %s"
+msgstr ""
+
+#: includes/class-admin.php:1087
+msgid "What is blocked, and what is not"
+msgstr ""
+
+#: includes/class-admin.php:1088
+msgid "Only INCOMING visits are blocked: people, bots and services that open your website. Connections that your own server starts are never blocked, so WordPress, plugin and theme updates, Ubuntu / Apache / nginx / PHP / Plesk package updates, and outgoing e-mail keep working, whatever countries or networks you block."
+msgstr ""
+
+#: includes/class-admin.php:1089
+msgid "But some features need other services to come IN to your site."
+msgstr ""
+
+#. translators: %s: URL
+#: includes/class-admin.php:1089
+#, php-format
+msgid "Blocking their country or network can break them: SSL certificate renewal, search engines, link previews, payment confirmations (PayPal, Stripe), Jetpack and WordPress.com, uptime monitors, backup services and AI search engines. See the table \"Who needs to reach your site\" on the <a href=\"%s\">Help tab</a> before you block a cloud or a big country such as the USA."
+msgstr ""
+
+#. translators: %s: URL
+#: includes/class-admin.php:1090
+msgid "Need a break, for example while you test something? Use \"Pause blocking\" on the Overview tab: the plugin stays active, nothing is blocked until the pause ends."
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1108
+#, php-format
+msgid "Networks (ASN) · %d"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1109
+#, php-format
+msgid "Countries · %d"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1110
+#, php-format
+msgid "IP ranges · %d"
+msgstr ""
+
+#: includes/class-admin.php:1116
+msgid "Lists"
+msgstr ""
+
+#: includes/class-admin.php:1122
+msgid "Each download button saves a CSV file (opens in Excel, Google Sheets or LibreOffice). In Chrome and Edge a \"Save as\" window opens so you can browse to the folder where you want to save it; other browsers save it to your Downloads folder, or ask where to save it if that is set in the browser."
+msgstr ""
+
+#: includes/class-admin.php:1129
+msgid "Blocked networks (ASN)"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1130
+#, php-format
+msgid "Blocked ASNs (%d)"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1130
+#: includes/class-admin.php:1152
+#: includes/class-admin.php:1164
+msgid "All rules"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1130
+msgid "Columns of the file: BLOCKED ASN NUMBER, BLOCKED ASN NAME."
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1131
+msgid "No blocked networks yet. Add them on the Blocking rules tab."
+msgstr ""
+
+#: includes/class-admin.php:1138
+msgid "Always-allowed networks (ASN)"
+msgstr ""
+
+#: includes/class-admin.php:1139
+msgid "No always-allowed networks."
+msgstr ""
+
+#: includes/class-admin.php:1147
+msgid "Only these countries are allowed (all others are blocked)"
+msgstr ""
+
+#: includes/class-admin.php:1147
+msgid "Blocked countries"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1151
+#, php-format
+msgid "Only allowed countries (%d)"
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1151
+#, php-format
+msgid "Blocked countries (%d)"
+msgstr ""
+
+#: includes/class-admin.php:1154
+msgid "Columns of the file: ONLY ALLOWED COUNTRIES ISO, ONLY ALLOWED COUNTRIES COUNTRY."
+msgstr ""
+
+#: includes/class-admin.php:1154
+msgid "Columns of the file: BLOCKED COUNTRIES ISO, BLOCKED COUNTRIES COUNTRY."
+msgstr ""
+
+#: includes/class-admin.php:1156
+msgid "Country code (ISO, 2 letters)"
+msgstr ""
+
+#: includes/class-admin.php:1156
+msgid "No countries in your rules yet. Add them on the Blocking rules tab."
+msgstr ""
+
+#: includes/class-admin.php:1163
+msgid "Blocked IP ranges"
+msgstr ""
+
+#: includes/class-admin.php:1165
+msgid "IP range"
+msgstr ""
+
+#: includes/class-admin.php:1165
+msgid "No blocked IP ranges."
+msgstr ""
+
+#: includes/class-admin.php:1169
+msgid "Backup for import (JSON)"
+msgstr ""
+
+#: includes/class-admin.php:1170
+msgid "Includes your country mode, countries, protected countries, blocked and allowed networks (ASNs), blocked IP ranges and your allow list of IP addresses. Keep the file private: it contains your own IPs."
+msgstr ""
+
+#: includes/class-admin.php:1171
+msgid "Download backup for import (JSON)"
+msgstr ""
+
+#. translators: %s: URL
+#: includes/class-admin.php:1172
+#, php-format
+msgid "Need the actual IP ranges that are blocked (for a firewall or another tool)? Generate and download the \"Plain CIDR list\" on the <a href=\"%s\">Server level</a> tab."
+msgstr ""
+
+#: includes/class-admin.php:1175
+#: includes/class-admin.php:1183
+#: includes/class-admin.php:1490
+msgid "Import"
+msgstr ""
+
+#: includes/class-admin.php:1179
+msgid "Backup file (JSON, CSV or text)"
+msgstr ""
+
+#: includes/class-admin.php:1180
+msgid "Add to the current rules"
+msgstr ""
+
+#: includes/class-admin.php:1181
+msgid "Replace the current countries and ASNs"
+msgstr ""
+
+#: includes/class-admin.php:1182
+msgid "Accepts the JSON or CSV export of this plugin, or a plain text file with one value per line: \"IL\", \"AS15169\", \"15169\"."
+msgstr ""
+
+#: includes/class-admin.php:1188
+msgid "Country list (ISO 3166-1)"
+msgstr ""
+
+#: includes/class-admin.php:1189
+msgid "Countries are blocked or allowed by their two-letter ISO 3166-1 alpha-2 code (for example IL, US, DE), because that is what the IP databases return. The three-letter code is kept for reference only."
+msgstr ""
+
+#. translators: 1: count, 2: date
+#: includes/class-admin.php:1193
+#, php-format
+msgid "In use: %1$d countries, updated on %2$s from the ISO 3166-1 data of the Debian iso-codes project (via pycountry on GitHub)."
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:1195
+#, php-format
+msgid "In use: the list that came with the plugin (%d countries, checked on 2026-12-09)."
+msgstr ""
+
+#. translators: 1: date, 2: message
+#: includes/class-admin.php:1199
+#, php-format
+msgid "Last update attempt %1$s failed: %2$s"
+msgstr ""
+
+#: includes/class-admin.php:1201
+msgid "ISO sells its official machine-readable files, so there is no free official JSON. The update button downloads the same ISO data from a free, widely used open-source copy. If it fails, the plugin keeps working with the list it has (the last good update, or the one that came with the plugin). Codes in your rules are never removed by an update."
+msgstr ""
+
+#: includes/class-admin.php:1202
+msgid "Update country list now"
+msgstr ""
+
+#: includes/class-admin.php:1204
+msgid "Use the list that came with the plugin"
+msgstr ""
+
+#: includes/class-admin.php:1228
+msgid "Remove this server address?"
+msgstr ""
+
+#. translators: 1: IP address, 2: sources, 3: date
+#: includes/class-admin.php:1230
+#, php-format
+msgid "found by %1$s, last seen %2$s"
+msgstr ""
+
+#: includes/class-admin.php:1231
+msgid "Remove it only if this server will never use this address again (for example the old server after a move). If the server still has it, it is added back at the next check. After removal, visitors from this address are treated like everyone else."
+msgstr ""
+
+#: includes/class-admin.php:1232
+msgid "Yes, remove this address"
+msgstr ""
+
+#: includes/class-admin.php:1233
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin.php:1237
+msgid "Allow list (never blocked)"
+msgstr ""
+
+#: includes/class-admin.php:1242
+msgid "One IPv4 / IPv6 address or CIDR range per line. Text after # is a note."
+msgstr ""
+
+#: includes/class-admin.php:1246
+msgid "Automatic protection"
+msgstr ""
+
+#: includes/class-admin.php:1248
+msgid "This server's own addresses (always allowed)"
+msgstr ""
+
+#: includes/class-admin.php:1249
+msgid "Collected from the address requests arrive at, the network interfaces, the host name, the site's DNS records (only when there is no proxy or CDN in front) and a self-check request, on activation, on every update, daily and when the site address changes. New addresses are added at once; old ones are never removed automatically, so a server move cannot lock the site out (you can remove an old address yourself with \"Remove…\", after a confirmation). WP-Cron, Site Health and loopback requests keep working. This protection cannot be switched off."
+msgstr ""
+
+#: includes/class-admin.php:1252
+msgid "None stored yet; the address this request arrived at is allowed anyway."
+msgstr ""
+
+#: includes/class-admin.php:1254
+msgid "Address"
+msgstr ""
+
+#: includes/class-admin.php:1254
+#: includes/class-admin.php:1337
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin.php:1254
+msgid "Found by"
+msgstr ""
+
+#: includes/class-admin.php:1254
+msgid "First seen"
+msgstr ""
+
+#: includes/class-admin.php:1254
+msgid "Last seen"
+msgstr ""
+
+#: includes/class-admin.php:1256
+msgid "private"
+msgstr ""
+
+#: includes/class-admin.php:1256
+msgid "public"
+msgstr ""
+
+#: includes/class-admin.php:1257
+msgid "Remove…"
+msgstr ""
+
+#: includes/class-admin.php:1261
+msgid "Always allow local and private networks"
+msgstr ""
+
+#: includes/class-admin.php:1261
+msgid "Recommended: keep on."
+msgstr ""
+
+#: includes/class-admin.php:1262
+msgid "Never block logged-in administrators"
+msgstr ""
+
+#: includes/class-admin.php:1262
+msgid "Recommended: keep on. If you travel and log in from a blocked place, the site still works once you are logged in. It does not help on the login page while you are logged out, and it does not apply to server-level rules."
+msgstr ""
+
+#: includes/class-admin.php:1263
+msgid "Allow the IP an administrator logs in from for this many days"
+msgstr ""
+
+#: includes/class-admin.php:1264
+msgid "Only real logins count, not page views. Keep this short when administrators share an office or mobile IP with other people."
+msgstr ""
+
+#: includes/class-admin.php:1265
+msgid "Trial mode: undo rule changes automatically unless I confirm them within 10 minutes"
+msgstr ""
+
+#: includes/class-admin.php:1265
+msgid "Recommended: keep on. It protects you from locking yourself out by mistake."
+msgstr ""
+
+#: includes/class-admin.php:1269
+msgid "These countries are never blocked as a country. ASN rules still apply: if you block the network you use, allow-list your IP."
+msgstr ""
+
+#: includes/class-admin.php:1270
+msgid "When you save country rules, your current country is added here automatically and stays until you remove it. Nothing is protected silently."
+msgstr ""
+
+#: includes/class-admin.php:1274
+msgid "If you are ever locked out"
+msgstr ""
+
+#: includes/class-admin.php:1276
+msgid "Add <code>define( 'CASNB_DISABLE', true );</code> to <code>wp-config.php</code> (above \"That's all, stop editing\"). All site-level blocking stops immediately."
+msgstr ""
+
+#: includes/class-admin.php:1277
+msgid "Or run <code>wp casnb disable</code> or <code>wp casnb allow 203.0.113.10</code> with WP-CLI."
+msgstr ""
+
+#: includes/class-admin.php:1278
+msgid "Or rename the folder <code>wp-content/plugins/country-asn-block</code> with SFTP / the hosting file manager."
+msgstr ""
+
+#: includes/class-admin.php:1279
+msgid "Server-level rules are separate: run \"sudo casnb-apply --remove\" as root."
+msgstr ""
+
+#: includes/class-admin.php:1285
+msgid "Emergency login (secret link + code)"
+msgstr ""
+
+#: includes/class-admin.php:1287
+msgid "Emergency login is set up."
+msgstr ""
+
+#: includes/class-admin.php:1287
+msgid "Emergency login is NOT set up yet. Prepare it now, while you can still log in."
+msgstr ""
+
+#: includes/class-admin.php:1291
+msgid "One-click emergency link (last resort, no FTP or SSH needed)"
+msgstr ""
+
+#: includes/class-admin.php:1292
+msgid "A last resort. If you lock yourself out, open the link on any device and enter a backup code or a code e-mailed to your verified address: blocking is paused for the whole site for 60 minutes and then resumes by itself. Without a code the link changes nothing."
+msgstr ""
+
+#. translators: %d: days
+#: includes/class-admin.php:1298
+#, php-format
+msgid "Administrator IPs allowed automatically (last %d days)"
+msgstr ""
+
+#: includes/class-admin.php:1300
+msgid "None yet."
+msgstr ""
+
+#: includes/class-admin.php:1335
+msgid "Installed database"
+msgstr ""
+
+#: includes/class-admin.php:1337
+#: includes/class-admin.php:1620
+msgid "File"
+msgstr ""
+
+#: includes/class-admin.php:1337
+msgid "Built"
+msgstr ""
+
+#: includes/class-admin.php:1337
+#: includes/class-admin.php:1551
+msgid "Installed"
+msgstr ""
+
+#: includes/class-admin.php:1337
+msgid "Size"
+msgstr ""
+
+#: includes/class-admin.php:1337
+msgid "From"
+msgstr ""
+
+#: includes/class-admin.php:1351
+#: includes/class-admin.php:2799
+msgid "No database installed yet."
+msgstr ""
+
+#: includes/class-admin.php:1355
+msgid "Last update attempt:"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin.php:1359
+#, php-format
+msgid "Next automatic check: %s UTC"
+msgstr ""
+
+#. translators: %s: source name
+#: includes/class-admin.php:1363
+#, php-format
+msgid "Download latest from %s"
+msgstr ""
+
+#: includes/class-admin.php:1364
+msgid "To use another source, choose it below and click \"Save changes\": the new files are downloaded right away."
+msgstr ""
+
+#: includes/class-admin.php:1369
+msgid "Source: where the database comes from"
+msgstr ""
+
+#: includes/class-admin.php:1370
+msgid "Choose one source and click \"Save changes\". Each card says where the files come from, whether you need an account, and the exact steps. Sources that need a key have their fields inside their card."
+msgstr ""
+
+#: includes/class-admin.php:1376
+msgid "Updates:"
+msgstr ""
+
+#: includes/class-admin.php:1377
+msgid "credit required"
+msgstr ""
+
+#: includes/class-admin.php:1381
+msgid "How to get a free key, step by step"
+msgstr ""
+
+#: includes/class-admin.php:1381
+msgid "Where it comes from and how it is downloaded"
+msgstr ""
+
+#: includes/class-admin.php:1397
+msgid "IPinfo token (secret)"
+msgstr ""
+
+#: includes/class-admin.php:1397
+#: includes/class-admin.php:1403
+msgid "Saved. Leave empty to keep it."
+msgstr ""
+
+#: includes/class-admin.php:1397
+msgid "Paste your token here"
+msgstr ""
+
+#: includes/class-admin.php:1398
+msgid "Set in wp-config.php (CASNB_IPINFO_TOKEN)."
+msgstr ""
+
+#: includes/class-admin.php:1398
+msgid "✓ A token is saved (hidden)."
+msgstr ""
+
+#: includes/class-admin.php:1398
+msgid "No token saved yet."
+msgstr ""
+
+#: includes/class-admin.php:1402
+msgid "MaxMind Account ID"
+msgstr ""
+
+#: includes/class-admin.php:1402
+msgid "Set in wp-config.php (CASNB_MAXMIND_ACCOUNT_ID)."
+msgstr ""
+
+#: includes/class-admin.php:1403
+msgid "MaxMind license key (secret)"
+msgstr ""
+
+#: includes/class-admin.php:1403
+msgid "Paste your license key here"
+msgstr ""
+
+#: includes/class-admin.php:1404
+msgid "Set in wp-config.php (CASNB_MAXMIND_LICENSE_KEY)."
+msgstr ""
+
+#: includes/class-admin.php:1404
+msgid "✓ A license key is saved (hidden)."
+msgstr ""
+
+#: includes/class-admin.php:1404
+msgid "No license key saved yet."
+msgstr ""
+
+#: includes/class-admin.php:1409
+msgid "Keep the secrets out of the database (wp-config.php)"
+msgstr ""
+
+#: includes/class-admin.php:1410
+msgid "Instead of typing a token or key above, you can add these lines to wp-config.php (above \"That's all, stop editing\"). The fields above are then locked and the secret is never stored in the WordPress database:"
+msgstr ""
+
+#: includes/class-admin.php:1413
+msgid "Secrets are sent only to their own provider (ipinfo.io or maxmind.com) over HTTPS, are never shown again after saving, and are deleted when the plugin is deleted."
+msgstr ""
+
+#: includes/class-admin.php:1418
+msgid "Automatic updates"
+msgstr ""
+
+#: includes/class-admin.php:1419
+msgid "Update the database automatically"
+msgstr ""
+
+#: includes/class-admin.php:1419
+msgid "Recommended. A daily job checks for a new file and downloads it only when it changed."
+msgstr ""
+
+#: includes/class-admin.php:1420
+msgid "Make sure the daily job really runs (WP-Cron and server cron)"
+msgstr ""
+
+#: includes/class-admin.php:1421
+msgid "WordPress runs its scheduled jobs (\"WP-Cron\") when someone visits the site. On a quiet site, or when DISABLE_WP_CRON is set in wp-config.php, add this line to the server's crontab (crontab -e) so the jobs run every 15 minutes:"
+msgstr ""
+
+#. translators: %s: date or "never"
+#: includes/class-admin.php:1426
+#, php-format
+msgid "Last daily job: %s"
+msgstr ""
+
+#. translators: %s: date or "never"
+#: includes/class-admin.php:1426
+msgid "not yet"
+msgstr ""
+
+#. translators: %s: date or "never"
+#: includes/class-admin.php:1426
+msgid "DISABLE_WP_CRON is set: the line above is required."
+msgstr ""
+
+#: includes/class-admin.php:1427
+msgid "Check for a new version"
+msgstr ""
+
+#: includes/class-admin.php:1429
+msgid "Daily"
+msgstr ""
+
+#: includes/class-admin.php:1430
+msgid "Weekly"
+msgstr ""
+
+#: includes/class-admin.php:1431
+msgid "Monthly"
+msgstr ""
+
+#: includes/class-admin.php:1436
+msgid "Unchanged files are not downloaded again (the plugin compares ETag / Last-Modified first). MaxMind requires deleting old copies within 30 days of a new release; with automatic updates on, this happens for you."
+msgstr ""
+
+#: includes/class-admin.php:1439
+msgid "Credit for the data provider"
+msgstr ""
+
+#: includes/class-admin.php:1442
+msgid "Show the credit in a small line at the bottom of every page of my site"
+msgstr ""
+
+#: includes/class-admin.php:1443
+msgid "I credit the provider elsewhere on my site myself, for example on my privacy page with the shortcode [casnb_credit]"
+msgstr ""
+
+#: includes/class-admin.php:1448
+msgid "The license of the selected source requires a credit. Blocking cannot be turned on until you choose. Credit text:"
+msgstr ""
+
+#: includes/class-admin.php:1458
+msgid "The selected source does not require a credit."
+msgstr ""
+
+#: includes/class-admin.php:1463
+msgid "Compare the databases for one IP address"
+msgstr ""
+
+#: includes/class-admin.php:1470
+msgid "Upload your own MMDB file"
+msgstr ""
+
+#. translators: 1: piece size, 2: server upload limit
+#: includes/class-admin.php:1474
+#, php-format
+msgid "Upload an .mmdb, .mmdb.gz or MaxMind .tar.gz file with ASN and/or country data (GeoLite2 / GeoIP2 ASN or Country, DB-IP, IPinfo, IPtoASN, IP2Location MMDB). Large files are fine: the file is sent in pieces of %1$s, so your PHP upload limit (%2$s) does not matter. A firewall or proxy body limit lower than one piece can still block it; then use SFTP below."
+msgstr ""
+
+#. translators: 1: piece size, 2: server upload limit
+#: includes/class-admin.php:1474
+msgid "Uploading switches the source to \"My own MMDB files\", and automatic updates stop."
+msgstr ""
+
+#: includes/class-admin.php:1476
+msgid "Database file"
+msgstr ""
+
+#: includes/class-admin.php:1477
+msgid "File contains"
+msgstr ""
+
+#: includes/class-admin.php:1477
+msgid "Detect automatically"
+msgstr ""
+
+#: includes/class-admin.php:1477
+msgid "ASN + country"
+msgstr ""
+
+#: includes/class-admin.php:1478
+msgid "Upload and install"
+msgstr ""
+
+#: includes/class-admin.php:1479
+msgid "Upload progress"
+msgstr ""
+
+#: includes/class-admin.php:1481
+msgid "Upload fails? Upload with SFTP instead"
+msgstr ""
+
+#: includes/class-admin.php:1482
+msgid "Copy the file with SFTP, scp or the hosting file manager into this folder, then click \"Import\" below:"
+msgstr ""
+
+#: includes/class-admin.php:1500
+msgid "No files waiting in the folder."
+msgstr ""
+
+#: includes/class-admin.php:1502
+msgid "With shell access: <code>wp casnb import-db /path/to/file.mmdb</code>."
+msgstr ""
+
+#. translators: %s: help tab link
+#: includes/class-admin.php:1503
+#, php-format
+msgid "Where upload limits come from and how to raise them: see <a href=\"%s\">Help &amp; legal</a>."
+msgstr ""
+
+#: includes/class-admin.php:1514
+msgid "Type any IPv4 or IPv6 address. You see what the current rules would do, and a table with the network (ASN) and country that every installed database gives for it, side by side (up to 4 databases), so you can spot an outdated or different database. Nothing is changed."
+msgstr ""
+
+#: includes/class-admin.php:1515
+msgid "Test"
+msgstr ""
+
+#: includes/class-admin.php:1525
+msgid "Several databases: when one does not know an address"
+msgstr ""
+
+#: includes/class-admin.php:1526
+msgid "How it works: the plugin always asks the MAIN database (the source chosen above) first. You can keep up to 3 extra databases next to it. They are asked in the order shown below, and only how you choose here:"
+msgstr ""
+
+#: includes/class-admin.php:1528
+msgid "Extra databases (checked in this order)"
+msgstr ""
+
+#: includes/class-admin.php:1536
+msgid "this is the main database"
+msgstr ""
+
+#: includes/class-admin.php:1536
+msgid "needs its token or key above"
+msgstr ""
+
+#: includes/class-admin.php:1539
+msgid "Each extra database is downloaded when you save, updated with the main one every day, and needs its own credit if its license asks for one (the credit line then names every database in use). MaxMind as an extra database also follows the 30-day rule."
+msgstr ""
+
+#: includes/class-admin.php:1540
+msgid "How the databases work together"
+msgstr ""
+
+#: includes/class-admin.php:1542
+msgid "Fill gaps (recommended): use the main database; only when it does not know an address's network or country, take that from the first extra database that knows it."
+msgstr ""
+
+#: includes/class-admin.php:1543
+msgid "Main database only: extra databases are used only for the comparison table, never for blocking."
+msgstr ""
+
+#: includes/class-admin.php:1544
+msgid "Strict: block an address when ANY installed database matches one of your block rules, even if the main database does not. More blocking, also more mistakes (old or wrong data in one database is enough)."
+msgstr ""
+
+#: includes/class-admin.php:1548
+msgid "If two databases disagree, the order decides in \"Fill gaps\" (the main database always wins when it knows the answer), and any match decides in \"Strict\". Server-level rule files are always built from the main database."
+msgstr ""
+
+#: includes/class-admin.php:1551
+msgid "Extra database"
+msgstr ""
+
+#: includes/class-admin.php:1551
+msgid "Files"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin.php:1574
+#, php-format
+msgid "Database updates work. Last successful update or check: %s."
+msgstr ""
+
+#: includes/class-admin.php:1578
+msgid "The last update failed"
+msgstr ""
+
+#. translators: 1: date and time, 2: message
+#: includes/class-admin.php:1580
+#, php-format
+msgid "Failed on %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin.php:1583
+#, php-format
+msgid "Last successful update: %s. The plugin tries again automatically every day."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-admin.php:1587
+#, php-format
+msgid "If no update succeeds before %s, the MaxMind database will be removed on that day (30 days after the last successful update), as the MaxMind GeoLite license requires. Until a new download succeeds, nothing will be blocked. You will also get an e-mail."
+msgstr ""
+
+#: includes/class-admin.php:1599
+msgid "Where the database files are on your server"
+msgstr ""
+
+#: includes/class-admin.php:1601
+msgid "How the files are read: nothing to install"
+msgstr ""
+
+#: includes/class-admin.php:1601
+msgid "All databases (DB-IP, IPtoASN, IPinfo, MaxMind and your own uploads) use the same MMDB file format and are read by the same reader, which is part of this plugin: MaxMind's open-source MMDB reader for PHP, in plain PHP. No PHP extension, no database server and no installation step are needed, and it does not touch MySQL or other database tools. It has its own name inside the plugin, so it cannot clash with another plugin or with the optional \"maxminddb\" PHP extension. A lookup takes about 0.015 ms. The files are read straight from the folder below; nothing is copied into the WordPress database."
+msgstr ""
+
+#: includes/class-admin.php:1602
+msgid "The plugin keeps its database files in one private folder. Visitors cannot download them: the folder is outside the public web folder when the server allows it, and otherwise it is protected with .htaccess and index files."
+msgstr ""
+
+#: includes/class-admin.php:1603
+msgid "Folder:"
+msgstr ""
+
+#: includes/class-admin.php:1603
+msgid "(inside the public web folder, protected by .htaccess; on nginx add the rule from the Help tab)"
+msgstr ""
+
+#: includes/class-admin.php:1605
+msgid "Folder status:"
+msgstr ""
+
+#. translators: 1: time, 2: reason, 3: time
+#: includes/class-admin.php:1610
+#, php-format
+msgid "The copy to a folder of its own failed at %1$s (%2$s). Next try at %3$s."
+msgstr ""
+
+#. translators: %s: folder
+#: includes/class-admin.php:1617
+#, php-format
+msgid "Unused copy of the data folder made by this site (not in use, not the old folder): %s"
+msgstr ""
+
+#. translators: %s: folder
+#: includes/class-admin.php:1617
+msgid "Delete this unused copy"
+msgstr ""
+
+#: includes/class-admin.php:1619
+msgid "The folder also holds a list of network names, daily block counters (numbers only, no IP addresses), a temporary download folder, the protection files (.htaccess, index.php, index.html) and owner.txt, which says which site created the folder. Deleting the plugin deletes the folder only on the site that created it."
+msgstr ""
+
+#: includes/class-admin.php:1620
+msgid "Contains"
+msgstr ""
+
+#: includes/class-admin.php:1620
+msgid "On disk now"
+msgstr ""
+
+#: includes/class-admin.php:1622
+msgid "Networks (ASN number and name)"
+msgstr ""
+
+#: includes/class-admin.php:1623
+msgid "Countries (two-letter ISO code)"
+msgstr ""
+
+#: includes/class-admin.php:1624
+msgid "Both in one file (IPinfo Lite, some uploads)"
+msgstr ""
+
+#: includes/class-admin.php:1627
+msgid "not present"
+msgstr ""
+
+#. translators: 1: database name, 2: edition, 3: license
+#: includes/class-admin.php:1635
+#, php-format
+msgid "Starter database included in the plugin: %1$s (%2$s, %3$s)"
+msgstr ""
+
+#. translators: 1: database name, 2: edition, 3: license
+#: includes/class-admin.php:1635
+msgid "in use until a database with this data is downloaded"
+msgstr ""
+
+#. translators: 1: database name, 2: edition, 3: license
+#: includes/class-admin.php:1635
+msgid "not used (a downloaded database is installed)"
+msgstr ""
+
+#: includes/class-admin.php:1638
+msgid "Replace the database by hand"
+msgstr ""
+
+#: includes/class-admin.php:1639
+msgid "Easiest: use \"Upload your own MMDB file\" below. The plugin checks the file before it replaces the old one."
+msgstr ""
+
+#: includes/class-admin.php:1640
+msgid "Large file or slow connection: copy it with SFTP or the hosting file manager into the \"incoming\" folder shown below the upload box, then click \"Import\"."
+msgstr ""
+
+#: includes/class-admin.php:1641
+msgid "With SSH: <code>wp casnb import-db /path/to/file.mmdb</code>."
+msgstr ""
+
+#: includes/class-admin.php:1642
+msgid "Expert way: overwrite asn.mmdb / country.mmdb / combined.mmdb in the folder above directly (same name, readable by the web server user). The plugin does not check such a file, so test a few addresses on the Overview tab afterwards. Choose \"My own MMDB files\" as the source first, otherwise the next automatic update replaces your file."
+msgstr ""
+
+#: includes/class-admin.php:1652
+msgid "Your own database: at your own risk"
+msgstr ""
+
+#: includes/class-admin.php:1652
+msgid "Upload only a database that you are legally allowed to use on this website, under its license, and give the credit its license asks for. You are responsible for the file and for what it blocks. Uploading, replacing or editing database files is done AT YOUR OWN RISK; the plugin is provided \"as is\", without warranty."
+msgstr ""
+
+#: includes/class-admin.php:1663
+msgid "Text to copy"
+msgstr ""
+
+#: includes/class-admin.php:1674
+msgid "Cloudflare address ranges"
+msgstr ""
+
+#. translators: 1: total ranges, 2: built-in ranges, 3: ranges learned from Cloudflare
+#: includes/class-admin.php:1676
+#, php-format
+msgid "The plugin knows %1$d Cloudflare ranges: %2$d built in (checked on 2026-12-09) and %3$d learned from Cloudflare since."
+msgstr ""
+
+#: includes/class-admin.php:1677
+msgid "Refreshing asks Cloudflare for its current list (its public API, api.cloudflare.com) once a day while the Cloudflare header is in use, and on plugin activation. New ranges are ADDED; nothing is ever removed or reset, even when Cloudflare cannot be reached or answers with something unexpected. Ranges that Cloudflare no longer lists are only reported below."
+msgstr ""
+
+#. translators: 1: date, 2: message
+#: includes/class-admin.php:1680
+#, php-format
+msgid "Last refresh %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: ranges
+#: includes/class-admin.php:1684
+#, php-format
+msgid "Kept although Cloudflare does not list them any more: %s"
+msgstr ""
+
+#: includes/class-admin.php:1686
+msgid "Refresh from Cloudflare now"
+msgstr ""
+
+#: includes/class-admin.php:1687
+msgid "nginx lines with the current list (for nginx's real_ip module)"
+msgstr ""
+
+#: includes/class-admin.php:1710
+msgid "Messages from the plugin developer"
+msgstr ""
+
+#: includes/class-admin.php:1711
+msgid "News, reminders and warnings about this plugin. Messages that come with a plugin update are always shown here. Messages are text only: they never change a setting. If a message asks you to turn protection off or to enter a password somewhere, it is not from us."
+msgstr ""
+
+#: includes/class-admin.php:1713
+msgid "No messages."
+msgstr ""
+
+#: includes/class-admin.php:1717
+msgid "New"
+msgstr ""
+
+#: includes/class-admin.php:1718
+msgid "from the developer's message feed"
+msgstr ""
+
+#: includes/class-admin.php:1718
+msgid "came with this plugin version"
+msgstr ""
+
+#: includes/class-admin.php:1721
+msgid "More information"
+msgstr ""
+
+#: includes/class-admin.php:1726
+msgid "Mark all as read"
+msgstr ""
+
+#: includes/class-admin.php:1731
+msgid "Receive messages from the developer"
+msgstr ""
+
+#: includes/class-admin.php:1732
+msgid "Check for new messages once a week"
+msgstr ""
+
+#. translators: %s: URL
+#: includes/class-admin.php:1732
+#, php-format
+msgid "Off by default. When on, the site downloads a small text file once a week from %s. Nothing about your site is sent."
+msgstr ""
+
+#: includes/class-admin.php:1736
+msgid "Check now"
+msgstr ""
+
+#: includes/class-admin.php:1752
+msgid "What WordPress sees for your visit"
+msgstr ""
+
+#: includes/class-admin.php:1755
+msgid "Detected visitor IP"
+msgstr ""
+
+#: includes/class-admin.php:1759
+msgid "WordPress sees a private address instead of your real IP. Your site is behind a proxy (nginx, Cloudflare, a load balancer). Add the proxy's address under \"Trusted proxies\" below, or blocking will not work."
+msgstr ""
+
+#: includes/class-admin.php:1766
+msgid "Use Cloudflare settings"
+msgstr ""
+
+#: includes/class-admin.php:1775
+msgid "Use nginx-on-this-server settings"
+msgstr ""
+
+#: includes/class-admin.php:1782
+msgid "Confirm your address in Setup"
+msgstr ""
+
+#: includes/class-admin.php:1784
+msgid "Reverse proxy settings"
+msgstr ""
+
+#: includes/class-admin.php:1785
+msgid "Header that carries the visitor IP"
+msgstr ""
+
+#: includes/class-admin.php:1790
+msgid "Choose the one header your proxy sets. There is no automatic mode on purpose: reading several headers would let visitors fake their address. After a change, confirm your address again in Setup (blocking pauses until then)."
+msgstr ""
+
+#: includes/class-admin.php:1791
+msgid "Trusted proxies (one IP or CIDR per line)"
+msgstr ""
+
+#: includes/class-admin.php:1792
+msgid "Headers are only believed when the request comes from one of these addresses. nginx on the same server: keep 127.0.0.1 and ::1. Cloudflare: Cloudflare's ranges are trusted automatically for the CF-Connecting-IP header; you do not need to list them here. Never trust 0.0.0.0/0."
+msgstr ""
+
+#: includes/class-admin.php:1793
+msgid "Keep Cloudflare's address list fresh even when nginx (not the plugin) reads the Cloudflare header"
+msgstr ""
+
+#: includes/class-admin.php:1793
+msgid "For servers where nginx has \"real_ip_header CF-Connecting-IP;\" and the plugin reads X-Real-IP. The plugin then compares your nginx list with Cloudflare's list on the Server check tab."
+msgstr ""
+
+#: includes/class-admin.php:1799
+msgid "nginx in front of Apache (Ubuntu)"
+msgstr ""
+
+#: includes/class-admin.php:1800
+msgid "In the nginx server block that proxies to Apache:"
+msgstr ""
+
+#: includes/class-admin.php:1805
+msgid "Overwrite both headers with $remote_addr (do not append). Then a visitor cannot inject a fake address, and Apache must listen on 127.0.0.1 only so nobody can reach it without nginx."
+msgstr ""
+
+#: includes/class-admin.php:1806
+msgid "Optional, so Apache logs and Apache-level rules also see the real IP: sudo a2enmod remoteip, then in the Apache config:"
+msgstr ""
+
+#: includes/class-admin.php:1832
+msgid "Is this for you?"
+msgstr ""
+
+#: includes/class-admin.php:1833
+msgid "Most sites do not need this. Site-level blocking (the other tabs) is enough unless bots are overloading your server, or you need blocking that page caches, static files and uploads cannot bypass. Only server-level blocking is absolute: nginx or the firewall stop blocked visitors before WordPress or any cache runs."
+msgstr ""
+
+#: includes/class-admin.php:1834
+msgid "It works differently from site-level blocking: it always covers the whole site (\"Where to block\" is ignored), logged-in administrators are NOT let through, and changes apply after the list is regenerated and applied. Your allow list, this server's addresses, private networks, recent administrator IPs, always-allowed ASNs and protected countries are left out of the list, and the root script also never blocks the addresses in /etc/casnb/allow.list or this host's own addresses. If you travel, add your network to \"Always allow these ASNs\" and your IPs to /etc/casnb/allow.list first."
+msgstr ""
+
+#: includes/class-admin.php:1835
+msgid "You need SSH access with sudo once (or a host who runs the steps below for you). WordPress never gets root rights: it only writes a list of IP ranges that a root timer reads, checks and applies."
+msgstr ""
+
+#: includes/class-admin.php:1838
+msgid "1. Generate the block list"
+msgstr ""
+
+#: includes/class-admin.php:1842
+msgid "Generate now"
+msgstr ""
+
+#: includes/class-admin.php:1844
+msgid "Download the list"
+msgstr ""
+
+#: includes/class-admin.php:1847
+msgid "Re-generate automatically after every database update and every rules change"
+msgstr ""
+
+#: includes/class-admin.php:1848
+msgid "Leave port 80 (plain HTTP) open for everybody at firewall level (recommended)"
+msgstr ""
+
+#: includes/class-admin.php:1848
+msgid "SSL certificate checks (Let's Encrypt and others) connect on port 80 from changing addresses in several countries. With this on, the firewall filters HTTPS (TCP and UDP 443) only; nginx still blocks port-80 visitors except the certificate folders. Turn it off only if you use DNS validation for certificates."
+msgstr ""
+
+#: includes/class-admin.php:1850
+msgid "Allow-only country mode creates very wide address ranges. For safety the root script refuses ranges wider than /8 (IPv4) or /16 (IPv6) unless you add Environment=CASNB_ALLOW_WIDE=1 to its systemd unit."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:1852
+#, php-format
+msgid "Before you install the firewall part, check for other firewalls on the server (ufw, firewalld, CSF, fail2ban, Imunify360, Plesk Firewall): see \"Conflicts with other firewalls\" on the <a href=\"%s\">Help tab</a> and run the read-only checks on the Server check tab."
+msgstr ""
+
+#: includes/class-admin.php:1854
+msgid "List file (path for the root script):"
+msgstr ""
+
+#: includes/class-admin.php:1858
+msgid "The server reads now:"
+msgstr ""
+
+#: includes/class-admin.php:1858
+msgid "Set it to:"
+msgstr ""
+
+#: includes/class-admin.php:1858
+msgid "Until then every new list is also written to the old path, so new protected (always allowed) addresses still reach the firewall and obsolete ones are removed there; otherwise a new administrator IP could be locked out at server level. The commands are in the red notice at the top of this page."
+msgstr ""
+
+#: includes/class-admin.php:1863
+msgid "Last applied by the server: unknown (the root script of version 1.2.4 or later leaves a receipt next to the list; older scripts do not)."
+msgstr ""
+
+#. translators: 1: date and time, 2: path, 3: END line
+#: includes/class-admin.php:1866
+#, php-format
+msgid "Last applied by the server: %1$s, from %2$s (%3$s)."
+msgstr ""
+
+#: includes/class-admin.php:1873
+msgid "Recommended: move the data folder outside the web root with <code>define( 'CASNB_DATA_DIR', '/var/lib/casnb-data/example.com/' );</code> in wp-config.php (create the folder first, owned by www-data)."
+msgstr ""
+
+#: includes/class-admin.php:1877
+msgid "2. One-time server setup (Ubuntu, as root)"
+msgstr ""
+
+#: includes/class-admin.php:1878
+msgid "Download the server kit files below (or take them from the server/ folder of the GitHub source), copy them to the server, for example with scp into your home folder, and run these commands from that folder."
+msgstr ""
+
+#: includes/class-admin.php:1882
+msgid "Download"
+msgstr ""
+
+#: includes/class-admin.php:1906
+msgid "Firewall: CASNB_FW=nft (default, Ubuntu 22.04/24.04, works next to ufw), ipset (iptables + ipset), or none. Use none when a CDN such as Cloudflare is in front: the firewall then only sees CDN addresses."
+msgstr ""
+
+#: includes/class-admin.php:1906
+msgid "Set it in the same place as CASNB_SRC: sudo systemctl edit casnb-apply.service, one line each, for example:"
+msgstr ""
+
+#: includes/class-admin.php:1906
+msgid "If the plugin later asks you to change the path, change only the CASNB_SRC line and keep the others."
+msgstr ""
+
+#: includes/class-admin.php:1907
+msgid "Only TCP 80/443 and UDP 443 are filtered. SSH and other services are never touched."
+msgstr ""
+
+#: includes/class-admin.php:1908
+msgid "Apache facing the internet without nginx: set CASNB_APACHE=yes and Include /etc/apache2/casnb/casnb-require.conf in the vhost <Directory> (see server/apache/)."
+msgstr ""
+
+#: includes/class-admin.php:1909
+msgid "nginx in front of Apache: proxy with \"proxy_set_header X-Real-IP $remote_addr;\" and \"proxy_set_header X-Forwarded-For $remote_addr;\" (overwrite, never append), and keep Apache listening on 127.0.0.1 only."
+msgstr ""
+
+#: includes/class-admin.php:1913
+msgid "Check and emergency recovery"
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "How it works"
+msgstr ""
+
+#: includes/class-admin.php:1939
+msgid "The plugin downloads a free IP database (MMDB file) to your server and keeps it current."
+msgstr ""
+
+#: includes/class-admin.php:1940
+msgid "For each visitor it looks up the network (ASN) and country locally, in microseconds. No visitor data is sent anywhere."
+msgstr ""
+
+#: includes/class-admin.php:1941
+msgid "With extra databases (Database tab) the main database is asked first; in \"Fill gaps\" mode an unknown network or country comes from the next database, in \"Strict\" mode any database that matches a block rule blocks. IPv4 and IPv6 work the same way."
+msgstr ""
+
+#: includes/class-admin.php:1942
+msgid "Rules are checked in this order; the first match decides:"
+msgstr ""
+
+#: includes/class-admin.php:1944
+msgid "Emergency link, paused blocking and SSL certificate checks: never blocked."
+msgstr ""
+
+#: includes/class-admin.php:1945
+msgid "Allow list, server addresses, private networks and administrator IPs: allowed."
+msgstr ""
+
+#: includes/class-admin.php:1946
+msgid "Always-allowed ASNs: allowed."
+msgstr ""
+
+#: includes/class-admin.php:1947
+msgid "Blocked IP ranges: blocked."
+msgstr ""
+
+#: includes/class-admin.php:1948
+msgid "Blocked ASNs: blocked."
+msgstr ""
+
+#: includes/class-admin.php:1949
+msgid "Protected countries: allowed."
+msgstr ""
+
+#: includes/class-admin.php:1950
+msgid "Country rules (block mode or allow-only mode)."
+msgstr ""
+
+#: includes/class-admin.php:1951
+msgid "IPs not in the database: as configured (allowed by default)."
+msgstr ""
+
+#. translators: %s: URL of the manual
+#: includes/class-admin.php:1958
+#, php-format
+msgid "The full manual in plain English, with screenshots, is on <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub (docs/MANUAL.md)</a>."
+msgstr ""
+
+#: includes/class-admin.php:1963
+msgid "Locked out of your own site? In this order"
+msgstr ""
+
+#: includes/class-admin.php:1966
+msgid "Changed rules less than 10 minutes ago? Wait: unconfirmed changes undo themselves."
+msgstr ""
+
+#: includes/class-admin.php:1967
+msgid "Open your secret emergency login link and use a backup code or a code e-mailed to your verified address. Your device (or this browser, when visitor addresses cannot be detected) is let through for 24 hours; then log in as usual."
+msgstr ""
+
+#: includes/class-admin.php:1968
+msgid "No link at hand: reach your login page from another network through a VPN, for example the free one built into the Opera browser (a third-party product, not connected to this plugin), with a location in a country you do not block."
+msgstr ""
+
+#: includes/class-admin.php:1969
+msgid "Last resort: the one-click emergency link (if you asked for one) with a backup code or an e-mailed code pauses blocking for 60 minutes."
+msgstr ""
+
+#: includes/class-admin.php:1970
+msgid "With server access: define( 'CASNB_DISABLE', true ); in wp-config.php, wp casnb disable, or rename the plugin folder."
+msgstr ""
+
+#: includes/class-admin.php:1975
+msgid "Limits of the VPN way:"
+msgstr ""
+
+#: includes/class-admin.php:1977
+msgid "It works only if the VPN server's country and network are not blocked by your own rules."
+msgstr ""
+
+#: includes/class-admin.php:1978
+msgid "It does not help when the lock-out comes from broken IP detection or from server-level blocking."
+msgstr ""
+
+#: includes/class-admin.php:1979
+msgid "Opera's VPN covers only browsing inside the Opera browser."
+msgstr ""
+
+#: includes/class-admin.php:1983
+msgid "After logging in through a VPN, the plugin remembers that address as an administrator address for 7 days, and everyone using the same VPN address is let through too. Fix your rules, then remove it under Lock-out safety → Administrator IPs allowed automatically."
+msgstr ""
+
+#: includes/class-admin.php:1988
+msgid "Upload size limits (for manual MMDB uploads)"
+msgstr ""
+
+#: includes/class-admin.php:1990
+msgid "The built-in uploader sends small pieces (up to 512 KB), so it normally works even with the default limits of PHP and nginx. If it still fails, one of these limits is usually the cause:"
+msgstr ""
+
+#: includes/class-admin.php:1991
+msgid "Where"
+msgstr ""
+
+#: includes/class-admin.php:1991
+msgid "Setting"
+msgstr ""
+
+#: includes/class-admin.php:1991
+msgid "Current value / how to change"
+msgstr ""
+
+#: includes/class-admin.php:2002
+msgid "Ask your host, or allow admin-ajax.php for administrators"
+msgstr ""
+
+#: includes/class-admin.php:2003
+msgid "Plan upload limit (100 MB on Free)"
+msgstr ""
+
+#: includes/class-admin.php:2003
+msgid "Chunks are small, so this only matters for other uploads"
+msgstr ""
+
+#: includes/class-admin.php:2004
+msgid "Disk / quota"
+msgstr ""
+
+#: includes/class-admin.php:2004
+msgid "Free space in wp-content/uploads"
+msgstr ""
+
+#: includes/class-admin.php:2004
+msgid "The file needs about twice its size while it is installed"
+msgstr ""
+
+#: includes/class-admin.php:2010
+msgid "Alternatives that bypass every web limit: upload the file with SFTP into the \"incoming\" folder shown on the Database tab and click Import, or run wp casnb import-db /path/file.mmdb."
+msgstr ""
+
+#: includes/class-admin.php:2013
+msgid "Data sources and licenses"
+msgstr ""
+
+#: includes/class-admin.php:2014
+msgid "Source"
+msgstr ""
+
+#: includes/class-admin.php:2014
+msgid "License"
+msgstr ""
+
+#: includes/class-admin.php:2014
+msgid "Credit"
+msgstr ""
+
+#: includes/class-admin.php:2024
+msgid "Not required"
+msgstr ""
+
+#: includes/class-admin.php:2027
+msgid "No database is included in the plugin. Each site downloads its own copy directly from the provider and accepts the provider's terms by doing so."
+msgstr ""
+
+#: includes/class-admin.php:2030
+msgid "Use at your own risk"
+msgstr ""
+
+#: includes/class-admin.php:2031
+msgid "This plugin is free software, provided \"as is\", without warranty of any kind, either expressed or implied, including the implied warranties of merchantability and fitness for a particular purpose. You use it at your own risk. The authors and copyright holders are not liable for any damage or loss that results from using it, including loss of data or a failure to work with other software. This follows sections 11 and 12 of the GNU General Public License version 2, which is the binding text. This summary is not legal advice. Please test the plugin on a staging site first and keep current backups."
+msgstr ""
+
+#: includes/class-admin.php:2032
+msgid "IP databases are never 100% accurate: VPNs, proxies, mobile networks and recently re-assigned addresses can be placed in the wrong country or network. Blocking may stop legitimate visitors, customers, payment callbacks, search engines or monitoring services. You are responsible for your configuration, for complying with the data providers' licenses and with the laws that apply to your site (for example accessibility, consumer and anti-discrimination rules). The authors are not liable for any damage, loss of traffic or revenue, or lock-out. See LICENSE (GPL-2.0-or-later) and DISCLAIMER.txt in the plugin folder."
+msgstr ""
+
+#: includes/class-admin.php:2057
+msgid "Since version 2.0.2 the block page shows only that access is blocked: no IP address, no reference and no credit. Blocking keeps working."
+msgstr ""
+
+#: includes/class-admin.php:2058
+msgid "Choose where to show the data credit."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:2058
+#, php-format
+msgid "The license of your data source requires a credit. Choose how to give it on the <a href=\"%s\">Setup tab, step 2</a>; blocking cannot be turned on until you do."
+msgstr ""
+
+#: includes/class-admin.php:2063
+msgid "Country & ASN Block protected your access:"
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:2071
+#, php-format
+msgid "Country & ASN Block is installed but not blocking anything yet. <a href=\"%s\">Finish setup (2 minutes)</a>."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:2074
+#, php-format
+msgid "<strong>A page cache is active.</strong> Cached pages are served before WordPress runs, so site-level blocking does not apply to them. Exclude blocked visitors from the cache, or use <a href=\"%s\">server-level blocking</a> (nginx), which runs before any cache."
+msgstr ""
+
+#. translators: %s: link
+#: includes/class-admin.php:2077
+#, php-format
+msgid "<strong>Country & ASN Block:</strong> blocking is on but no IP database is installed, so nothing is blocked. <a href=\"%s\">Download one now</a>."
+msgstr ""
+
+#: includes/class-admin.php:2080
+msgid "The last database update failed:"
+msgstr ""
+
+#: includes/class-admin.php:2085
+msgid "Country & ASN Block: your MaxMind GeoLite database is more than 30 days old. The GeoLite license requires using the updated version; turn on automatic updates or update now."
+msgstr ""
+
+#: includes/class-admin.php:2091
+msgid "<strong>Data folder inside the public web folder.</strong> Apache blocks it with .htaccess, but nginx ignores .htaccess and relies only on the random folder name. Move it outside the web root with <code>define( 'CASNB_DATA_DIR', '/path/outside/webroot/' );</code> in wp-config.php, or add the nginx rule from the Server level tab."
+msgstr ""
+
+#: includes/class-admin.php:2107
+#: includes/class-plugin-details.php:221
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-admin.php:2151
+msgid "Only network administrators can change these settings on a multisite network."
+msgstr ""
+
+#: includes/class-admin.php:2216
+msgid "IP detection settings changed: confirm your address again in Setup, step 1."
+msgstr ""
+
+#. translators: %d: number of countries
+#: includes/class-admin.php:2238
+#, php-format
+msgid "Mode changed to ALLOW ONLY: visitors from the %d listed country are allowed, every other country is now blocked."
+msgid_plural "Mode changed to ALLOW ONLY: visitors from the %d listed countries are allowed, every other country is now blocked."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of countries
+#: includes/class-admin.php:2240
+#, php-format
+msgid "Mode changed to BLOCK: the %d listed country is now blocked, every other country is allowed."
+msgid_plural "Mode changed to BLOCK: the %d listed countries are now blocked, every other country is allowed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:2241
+msgid "Check your site, then confirm the new rules within 10 minutes."
+msgstr ""
+
+#: includes/class-admin.php:2244
+msgid "Saved. \"Allow ONLY the selected countries\" is chosen but no country is selected, so no country rule is active (nothing is blocked by country)."
+msgstr ""
+
+#: includes/class-admin.php:2248
+msgid "Settings saved, but blocking was not turned on:"
+msgstr ""
+
+#: includes/class-admin.php:2251
+msgid "Blocking is on. Check that your site works, then click \"Keep the new rules\" within 10 minutes; otherwise it is undone automatically."
+msgstr ""
+
+#: includes/class-admin.php:2259
+#: includes/class-admin.php:2268
+#: includes/class-admin.php:2271
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:2264
+msgid "Settings saved. Enter the token or license key for this source, then save again to download."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin.php:2288
+#, php-format
+msgid "Blocking is paused until %s. Your rules are kept."
+msgstr ""
+
+#: includes/class-admin.php:2289
+msgid "Blocking is running again."
+msgstr ""
+
+#: includes/class-admin.php:2326
+msgid "The country list that came with the plugin is in use again."
+msgstr ""
+
+#: includes/class-admin.php:2338
+msgid "All messages marked as read."
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-admin.php:2364
+#, php-format
+msgid "Server address %s removed."
+msgstr ""
+
+#: includes/class-admin.php:2381
+msgid "Notice hidden."
+msgstr ""
+
+#. translators: %s: IP
+#: includes/class-admin.php:2423
+#, php-format
+msgid "%s was added to the allow list."
+msgstr ""
+
+#. translators: %s: IP
+#: includes/class-admin.php:2423
+msgid "Your IP is already in the allow list."
+msgstr ""
+
+#. translators: %d: count
+#: includes/class-admin.php:2467
+#, php-format
+msgid "%d item removed."
+msgid_plural "%d items removed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:2558
+msgid "Please choose a JSON, CSV or text file (up to 5 MB)."
+msgstr ""
+
+#: includes/class-admin.php:2636
+msgid "Not imported: the file lists countries for the other country mode (block vs. allow only). Choose \"Replace\" to take over the file's mode, or change the mode on the Blocking rules tab first."
+msgstr ""
+
+#. translators: 1: mode, 2: countries, 3: ASNs
+#: includes/class-admin.php:2660
+#, php-format
+msgid "Import complete. Country mode: %1$s, %2$d countries, %3$d blocked ASNs."
+msgstr ""
+
+#: includes/class-admin.php:2661
+msgid "allow only the listed countries"
+msgstr ""
+
+#: includes/class-admin.php:2661
+msgid "block the listed countries"
+msgstr ""
+
+#: includes/class-admin.php:2679
+msgid "File not found. Generate the rules first."
+msgstr ""
+
+#: includes/class-admin.php:2700
+msgid "Unknown file."
+msgstr ""
+
+#: includes/class-admin.php:2720
+msgid "File imported and installed."
+msgstr ""
+
+#: includes/class-admin.php:2751
+msgid "Part of the file did not reach the server, probably because of a server or firewall upload limit. Use \"Upload with SFTP instead\" below."
+msgstr ""
+
+#: includes/class-admin.php:2778
+msgid "Your database file was verified and installed. The source is now \"My own MMDB files\"."
+msgstr ""
+
+#: includes/class-admin.php:2796
+msgid "Please enter a valid IPv4 or IPv6 address."
+msgstr ""
+
+#: includes/class-asn-index.php:138
+msgid "Large cloud and hosting providers (common bot sources)"
+msgstr ""
+
+#: includes/class-asn-index.php:139
+msgid "Amazon AWS, Microsoft Azure, Google Cloud, DigitalOcean, OVH, Hetzner, Linode/Akamai, Vultr, Contabo, Alibaba, Tencent, Oracle, Scaleway, Leaseweb. Also blocks VPNs, uptime monitors, payment webhooks and some search and AI crawlers hosted there. Do not use together with \"Search engines\" unless you understand the overlap: Microsoft (AS8075) and Google (AS15169) are in both lists, and \"Always allow\" wins."
+msgstr ""
+
+#: includes/class-asn-index.php:144
+msgid "Search engines (always allow)"
+msgstr ""
+
+#: includes/class-asn-index.php:145
+msgid "Google (AS15169: Googlebot, Google-Extended, Gemini fetchers), Microsoft (AS8075: Bingbot, Copilot, and OpenAI bots that run on Azure), Apple (AS714: Applebot), Yandex (AS13238). Allowing a whole network also allows everything else on it, for example any Google Cloud or Azure customer on these ASNs."
+msgstr ""
+
+#: includes/class-asn-index.php:150
+msgid "Social network link previews (always allow)"
+msgstr ""
+
+#: includes/class-asn-index.php:151
+msgid "Meta: Facebook, Instagram, WhatsApp previews (AS32934), LinkedIn (AS14413), X / Twitter (AS13414). Without these, shared links show no title or picture."
+msgstr ""
+
+#: includes/class-blocker.php:452
+msgid "Unknown country"
+msgstr ""
+
+#. translators: 1: why the address is allowed, 2: CIDR
+#: includes/class-blocker.php:456
+#, php-format
+msgid "Always allowed: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-blocker.php:458
+msgid "No blocking rules are configured."
+msgstr ""
+
+#: includes/class-blocker.php:460
+msgid "No IP database is installed yet, so nothing is blocked."
+msgstr ""
+
+#. translators: %d: ASN
+#: includes/class-blocker.php:463
+#, php-format
+msgid "AS%d is in \"Always allow these ASNs\"."
+msgstr ""
+
+#. translators: %s: CIDR range
+#: includes/class-blocker.php:466
+#, php-format
+msgid "%s is in \"Blocked IP ranges\"."
+msgstr ""
+
+#. translators: 1: ASN, 2: network name
+#: includes/class-blocker.php:469
+#, php-format
+msgid "AS%1$d (%2$s) is blocked."
+msgstr ""
+
+#. translators: %s: country
+#: includes/class-blocker.php:472
+#, php-format
+msgid "%s is a protected country: country rules do not apply (network rules still do)."
+msgstr ""
+
+#. translators: %s: country
+#: includes/class-blocker.php:475
+#, php-format
+msgid "%s is not in the list of allowed countries."
+msgstr ""
+
+#. translators: %s: country
+#: includes/class-blocker.php:478
+#, php-format
+msgid "%s is a blocked country."
+msgstr ""
+
+#: includes/class-blocker.php:480
+msgid "The address or its country is not in the database (\"Visitors whose IP is not in the database\" applies)."
+msgstr ""
+
+#: includes/class-blocker.php:482
+msgid "The proxy header held a private or invalid address, so the request is treated as suspect."
+msgstr ""
+
+#: includes/class-blocker.php:484
+msgid "No rule matches: allowed."
+msgstr ""
+
+#: includes/class-client-ip.php:65
+msgid "No proxy: use the connection address (REMOTE_ADDR)"
+msgstr ""
+
+#: includes/class-client-ip.php:66
+msgid "X-Real-IP (nginx in front of Apache, most setups)"
+msgstr ""
+
+#: includes/class-client-ip.php:67
+msgid "X-Forwarded-For (load balancers; right-most untrusted address)"
+msgstr ""
+
+#: includes/class-client-ip.php:68
+msgid "CF-Connecting-IP (Cloudflare)"
+msgstr ""
+
+#: includes/class-client-ip.php:69
+msgid "True-Client-IP (Akamai, Cloudflare Enterprise)"
+msgstr ""
+
+#: includes/class-client-ip.php:208
+msgid "IP detection is broken: every visitor is blocked. The proxy header holds a private or invalid address. Check which header your proxy sets (IP detection tab). Logged-in administrators still get in; others can use the emergency sign-in."
+msgstr ""
+
+#: includes/class-client-ip.php:211
+msgid "Your site is behind Cloudflare, but the plugin is not set up for it: every visitor looks like a Cloudflare server. Click \"Use Cloudflare settings\" on the IP detection tab."
+msgstr ""
+
+#: includes/class-client-ip.php:213
+msgid "The detected visitor address belongs to Cloudflare. Use the Cloudflare settings on the IP detection tab."
+msgstr ""
+
+#: includes/class-client-ip.php:216
+msgid "WordPress sees a private address instead of your public IP. A proxy or load balancer is in front of the site: choose its header and add its address to \"Trusted proxies\". Until then every visitor would be treated as a local address and nothing would be blocked."
+msgstr ""
+
+#: includes/class-countries.php:198
+msgid "The country list could not be downloaded. The plugin keeps working with the list it already has. If this keeps happening, please contact the plugin support."
+msgstr ""
+
+#: includes/class-countries.php:208
+msgid "The downloaded country list did not look right, so it was not used. The plugin keeps working with the list it already has. If this keeps happening, please contact the plugin support."
+msgstr ""
+
+#. translators: 1: number of countries, 2: new codes, 3: changed names
+#: includes/class-countries.php:245
+#, php-format
+msgid "Country list updated: %1$d countries (%2$d new, %3$d renamed)."
+msgstr ""
+
+#: includes/class-door.php:448
+msgid "Enter a valid e-mail address."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-door.php:454
+#, php-format
+msgid "Please wait %d seconds before sending another code."
+msgstr ""
+
+#: includes/class-door.php:472
+msgid "Confirm your e-mail address for emergency sign-in"
+msgstr ""
+
+#. translators: %s: 6-digit code
+#: includes/class-door.php:474
+#, php-format
+msgid "Your confirmation code is: %s"
+msgstr ""
+
+#: includes/class-door.php:475
+msgid "Type it in WordPress → Country Block → Emergency login. It is valid for 10 minutes. If you did not ask for this, ignore this e-mail."
+msgstr ""
+
+#: includes/class-door.php:490
+msgid "Send a code first."
+msgstr ""
+
+#: includes/class-door.php:495
+msgid "The code has expired. Send a new one."
+msgstr ""
+
+#: includes/class-door.php:495
+msgid "Too many wrong codes. Send a new one."
+msgstr ""
+
+#: includes/class-door.php:495
+#: includes/class-door.php:1643
+msgid "Wrong code. Check the e-mail and try again."
+msgstr ""
+
+#: includes/class-door.php:1163
+msgid "a backup code"
+msgstr ""
+
+#: includes/class-door.php:1164
+msgid "a code e-mailed to the verified address"
+msgstr ""
+
+#: includes/class-door.php:1165
+msgid "the one-click emergency link and a code"
+msgstr ""
+
+#: includes/class-door.php:1168
+msgid "Its IP address is let through for 24 hours."
+msgstr ""
+
+#: includes/class-door.php:1169
+msgid "No visitor address could be detected (IP detection is broken), so only that browser is let through, for 24 hours."
+msgstr ""
+
+#: includes/class-door.php:1170
+msgid "Blocking is paused for the whole site for 60 minutes; it resumes by itself."
+msgstr ""
+
+#: includes/class-door.php:1173
+msgid "Your emergency sign-in page was opened"
+msgstr ""
+
+#: includes/class-door.php:1173
+msgid "Somebody opened your secret emergency sign-in page."
+msgstr ""
+
+#: includes/class-door.php:1174
+msgid "The e-mail address for emergency sign-in codes was changed"
+msgstr ""
+
+#. translators: 1: old address, 2: new address
+#: includes/class-door.php:1174
+#, php-format
+msgid "Emergency sign-in codes now go to %2$s instead of %1$s. This was confirmed in WordPress with a code sent to the new address. If you did not do this, log in, check your administrators and change the address back on the Emergency login tab."
+msgstr ""
+
+#. translators: 1: old address, 2: new address
+#: includes/class-door.php:1175
+msgid "The e-mail address for emergency sign-in codes was removed"
+msgstr ""
+
+#. translators: %s: old address
+#: includes/class-door.php:1175
+#, php-format
+msgid "Emergency sign-in codes are no longer sent to %s; only backup codes work now. If you did not do this, log in and verify an address again on the Emergency login tab."
+msgstr ""
+
+#. translators: %s: old address
+#: includes/class-door.php:1176
+msgid "Daily limit of emergency sign-in codes reached"
+msgstr ""
+
+#. translators: %s: old address
+#: includes/class-door.php:1176
+msgid "Your emergency page has sent the most sign-in codes it sends in one day. Somebody may be using your secret link. Until tomorrow, only backup codes work. Create a new secret link (Emergency login tab) if this was not you."
+msgstr ""
+
+#: includes/class-door.php:1177
+msgid "A sign-in code was requested on your emergency page"
+msgstr ""
+
+#: includes/class-door.php:1177
+msgid "Somebody asked for an e-mailed sign-in code, but typed an e-mail address that is NOT the verified one. No code was sent."
+msgstr ""
+
+#: includes/class-door.php:1177
+msgid "Somebody asked for an e-mailed sign-in code with the verified address. The code was sent to the verified address only."
+msgstr ""
+
+#. translators: %s: e-mail address typed on the page
+#: includes/class-door.php:1177
+#, php-format
+msgid "Address typed on the page: %s"
+msgstr ""
+
+#. translators: %s: e-mail address typed on the page
+#: includes/class-door.php:1178
+msgid "Someone entered your site through the emergency sign-in"
+msgstr ""
+
+#. translators: %s: method
+#: includes/class-door.php:1178
+#, php-format
+msgid "The emergency sign-in was used with %s."
+msgstr ""
+
+#. translators: %s: method
+#: includes/class-door.php:1178
+msgid "The WordPress password is still needed to log in."
+msgstr ""
+
+#. translators: %s: method
+#: includes/class-door.php:1179
+msgid "Emergency sign-in closed after wrong codes"
+msgstr ""
+
+#. translators: %s: method
+#: includes/class-door.php:1179
+msgid "Too many wrong codes were typed on your emergency sign-in page during the last hour. The page refuses codes from that address for one hour; other addresses are not locked."
+msgstr ""
+
+#: includes/class-door.php:1180
+msgid "Test notification"
+msgstr ""
+
+#: includes/class-door.php:1180
+msgid "This is a test of the emergency notices of Country & ASN Block. Nothing happened on your site."
+msgstr ""
+
+#: includes/class-door.php:1183
+msgid "Your one-click emergency link was opened"
+msgstr ""
+
+#: includes/class-door.php:1183
+msgid "Somebody opened the one-click emergency link that was e-mailed to you. Nothing changes unless a backup code or an e-mailed code is entered."
+msgstr ""
+
+#. translators: 1: site name, 2: site address
+#: includes/class-door.php:1196
+#, php-format
+msgid "Site: %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: date and time in the site's time zone, 2: time zone, 3: UTC date and time
+#. translators: 1: date and time, 2: time zone, 3: UTC date and time
+#: includes/class-door.php:1198
+#: includes/class-door.php:1748
+#, php-format
+msgid "Time: %1$s (%2$s) = %3$s UTC"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-door.php:1200
+#, php-format
+msgid "IP address: %s"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-door.php:1200
+msgid "(not detected)"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-door.php:1204
+#, php-format
+msgid "Connection address (as the server sees it): %s"
+msgstr ""
+
+#. translators: %s: browser identification (User-Agent)
+#: includes/class-door.php:1208
+#: includes/class-door.php:1750
+#, php-format
+msgid "Browser: %s"
+msgstr ""
+
+#: includes/class-door.php:1210
+msgid "If this was not you: log in, open Country Block → Emergency login, remove the devices let through, create a new secret link and new backup codes, and change your WordPress password."
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-door.php:1599
+#: includes/class-door.php:1805
+#, php-format
+msgid "Too many wrong codes. This page refuses codes from your address until %s (server time). Then try again."
+msgstr ""
+
+#: includes/class-door.php:1611
+#: includes/class-door.php:1639
+msgid "The code is correct, but the pass could not be stored. The code was NOT used up. Reload the page and try again."
+msgstr ""
+
+#: includes/class-door.php:1615
+msgid "None of these backup codes is valid (or they were already used)."
+msgstr ""
+
+#: includes/class-door.php:1618
+msgid "If your codes were made before version 1.2.2, paste one code at a time."
+msgstr ""
+
+#: includes/class-door.php:1643
+msgid "No code was requested from this browser in the last 10 minutes. Ask for a new code here."
+msgstr ""
+
+#: includes/class-door.php:1643
+msgid "Too many wrong tries for this code. Send a new code."
+msgstr ""
+
+#: includes/class-door.php:1668
+msgid "No e-mail address was verified for emergency sign-in. Use a backup code."
+msgstr ""
+
+#: includes/class-door.php:1671
+msgid "Enter the e-mail address you verified in the plugin."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/class-door.php:1680
+#, php-format
+msgid "A code was requested a moment ago. You can ask for another one in %d seconds."
+msgstr ""
+
+#. translators: %d: number of e-mails
+#: includes/class-door.php:1699
+#, php-format
+msgid "This site has already sent %d sign-in codes today, the most it sends in one day (protection against abuse of the link). Use a backup code, or try again tomorrow."
+msgstr ""
+
+#. translators: %s: the e-mail address the visitor typed
+#: includes/class-door.php:1720
+#, php-format
+msgid "If %s is the verified address, a 6-digit code is on its way. It is valid for 10 minutes. Type it below."
+msgstr ""
+
+#: includes/class-door.php:1742
+msgid "Your emergency sign-in code"
+msgstr ""
+
+#. translators: %s: 6-digit code
+#: includes/class-door.php:1744
+#, php-format
+msgid "Your emergency sign-in code is: %s"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-door.php:1746
+#, php-format
+msgid "It is valid for 10 minutes and works once. It was requested from the address %s."
+msgstr ""
+
+#: includes/class-door.php:1751
+msgid "If you did not ask for it, somebody has your secret link: create a new link in WordPress → Country Block → Emergency login."
+msgstr ""
+
+#: includes/class-door.php:1766
+msgid "You are let through"
+msgstr ""
+
+#. translators: %s: time
+#: includes/class-door.php:1769
+#, php-format
+msgid "Blocking is paused for the whole site until %s (60 minutes). It resumes by itself. This link is now used up."
+msgstr ""
+
+#: includes/class-door.php:1770
+msgid "Log in now with your normal WordPress user name and password and fix the rule that blocked you before the pause ends. To keep a way in, create new emergency access afterwards."
+msgstr ""
+
+#: includes/class-door.php:1771
+#: includes/class-door.php:1783
+msgid "Continue to the WordPress login"
+msgstr ""
+
+#: includes/class-door.php:1772
+#: includes/class-door.php:1785
+msgid "Forgot the password? Use \"Lost your password?\" on the login page."
+msgstr ""
+
+#: includes/class-door.php:1773
+#: includes/class-door.php:1808
+msgid "Emergency link"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-door.php:1777
+#, php-format
+msgid "This device (%s) may now open the whole site for 24 hours, including the login page."
+msgstr ""
+
+#: includes/class-door.php:1779
+msgid "This browser may now open the whole site for 24 hours, including the login page."
+msgstr ""
+
+#: includes/class-door.php:1780
+msgid "The site cannot detect visitor addresses right now (IP detection is broken, usually a proxy or CDN setting), which is probably why you were blocked. The pass is stored in this browser only. After logging in, fix it under Country Block → IP detection."
+msgstr ""
+
+#: includes/class-door.php:1782
+msgid "Now log in with your normal WordPress user name and password. Then fix the rule that blocked you."
+msgstr ""
+
+#: includes/class-door.php:1784
+msgid "Server-level rules are on: if the login page says \"Forbidden\", wait one minute and reload it."
+msgstr ""
+
+#: includes/class-door.php:1786
+#: includes/class-door.php:1808
+#: includes/class-door.php:1847
+msgid "Emergency sign-in"
+msgstr ""
+
+#: includes/class-door.php:1810
+msgid "Blocked from your own site? Prove it is you with one code. Blocking is then paused for the whole site for 60 minutes and you log in to WordPress as usual. Nothing changes without a code."
+msgstr ""
+
+#: includes/class-door.php:1811
+msgid "Blocked from your own site? Prove it is you with one code. Your device is then let through for 24 hours and you log in to WordPress as usual."
+msgstr ""
+
+#: includes/class-door.php:1816
+msgid "Opening this page, asking for a code and signing in are each e-mailed to the site administrator, with your IP address, browser and time."
+msgstr ""
+
+#: includes/class-door.php:1819
+msgid "2. The 6-digit code from the e-mail"
+msgstr ""
+
+#: includes/class-door.php:1821
+msgid "Check the code"
+msgstr ""
+
+#: includes/class-door.php:1823
+msgid "Send me a code"
+msgstr ""
+
+#: includes/class-door.php:1824
+msgid "Enter backup codes"
+msgstr ""
+
+#: includes/class-door.php:1828
+msgid "1. Your verified e-mail address"
+msgstr ""
+
+#: includes/class-door.php:1830
+msgid "Send code"
+msgstr ""
+
+#: includes/class-door.php:1831
+msgid "Only the address verified in the plugin receives a code. The code is valid for 10 minutes and works once."
+msgstr ""
+
+#: includes/class-door.php:1832
+msgid "I already have a code"
+msgstr ""
+
+#: includes/class-door.php:1834
+msgid "No e-mail address was verified for emergency sign-in on this site. Use a backup code."
+msgstr ""
+
+#: includes/class-door.php:1838
+msgid "Paste your backup codes"
+msgstr ""
+
+#: includes/class-door.php:1840
+msgid "How to paste:"
+msgstr ""
+
+#: includes/class-door.php:1840
+msgid "one code per line, exactly as saved, for example:"
+msgstr ""
+
+#: includes/class-door.php:1842
+msgid "You may paste one code or the whole saved list (up to 10). Dashes, spaces and small letters do not matter. Only ONE matching code is used up; the others stay valid."
+msgstr ""
+
+#: includes/class-door.php:1843
+msgid "Use backup code"
+msgstr ""
+
+#: includes/class-door.php:1846
+msgid "Country & ASN Block · emergency access"
+msgstr ""
+
+#: includes/class-help.php:33
+msgid "Not affected: your server starts this connection (outgoing)."
+msgstr ""
+
+#: includes/class-help.php:35
+msgid "WordPress core updates, translations"
+msgstr ""
+
+#: includes/class-help.php:36
+msgid "Plugins and themes from WordPress.org"
+msgstr ""
+
+#: includes/class-help.php:37
+msgid "Premium plugin / theme updates (other vendors)"
+msgstr ""
+
+#: includes/class-help.php:37
+msgid "Varies, often Cloudflare AS13335 or Amazon AS16509"
+msgstr ""
+
+#: includes/class-help.php:37
+#: includes/class-help.php:40
+msgid "Varies"
+msgstr ""
+
+#: includes/class-help.php:38
+msgid "Ubuntu packages (apt), incl. Apache and PHP from Ubuntu"
+msgstr ""
+
+#: includes/class-help.php:39
+msgid "PHP / Apache / nginx from the ondrej PPA (Launchpad)"
+msgstr ""
+
+#: includes/class-help.php:40
+msgid "nginx.org, packages.sury.org, Plesk (autoinstall.plesk.com) repositories"
+msgstr ""
+
+#: includes/class-help.php:40
+msgid "Served through CDNs; changes often"
+msgstr ""
+
+#: includes/class-help.php:41
+msgid "Let's Encrypt certificate checks (HTTP-01)"
+msgstr ""
+
+#: includes/class-help.php:41
+msgid "Certificate renewal fails. Keep \"Never block SSL certificate checks\" on."
+msgstr ""
+
+#: includes/class-help.php:41
+msgid "ISRG data centres (ASN not published) + Amazon AWS AS16509"
+msgstr ""
+
+#: includes/class-help.php:42
+msgid "ZeroSSL / Sectigo / DigiCert / Google Trust Services checks"
+msgstr ""
+
+#: includes/class-help.php:42
+msgid "Certificate issue or renewal fails. Same setting."
+msgstr ""
+
+#: includes/class-help.php:42
+msgid "Several clouds, no published list (multi-perspective checks)"
+msgstr ""
+
+#: includes/class-help.php:43
+msgid "Jetpack, WordPress.com, Akismet callbacks"
+msgstr ""
+
+#: includes/class-help.php:43
+msgid "Jetpack disconnects, backups and stats stop."
+msgstr ""
+
+#: includes/class-help.php:44
+msgid "Payment confirmations (PayPal IPN, Stripe webhooks)"
+msgstr ""
+
+#: includes/class-help.php:44
+msgid "Orders stay \"pending\"."
+msgstr ""
+
+#: includes/class-help.php:45
+msgid "Google search (Googlebot), Google-Extended, Gemini fetchers"
+msgstr ""
+
+#: includes/class-help.php:45
+msgid "Pages drop out of Google and Gemini answers."
+msgstr ""
+
+#: includes/class-help.php:46
+msgid "Bing / Copilot (Bingbot)"
+msgstr ""
+
+#: includes/class-help.php:46
+msgid "Pages drop out of Bing, DuckDuckGo and Copilot."
+msgstr ""
+
+#: includes/class-help.php:47
+msgid "Apple (Applebot, Siri / Spotlight)"
+msgstr ""
+
+#: includes/class-help.php:47
+msgid "No Apple search results."
+msgstr ""
+
+#: includes/class-help.php:48
+msgid "Facebook / Instagram / WhatsApp link previews"
+msgstr ""
+
+#: includes/class-help.php:48
+msgid "Shared links show no title or picture."
+msgstr ""
+
+#: includes/class-help.php:49
+msgid "LinkedIn link previews"
+msgstr ""
+
+#: includes/class-help.php:49
+msgid "Shared links show no preview."
+msgstr ""
+
+#: includes/class-help.php:50
+msgid "X / Twitter link previews"
+msgstr ""
+
+#: includes/class-help.php:50
+msgid "Shared links show no card."
+msgstr ""
+
+#: includes/class-help.php:51
+msgid "Not used for ChatGPT answers / training (your choice)."
+msgstr ""
+
+#: includes/class-help.php:51
+msgid "Microsoft Azure AS8075; OpenAI publishes exact ranges (openai.com/gptbot.json)"
+msgstr ""
+
+#: includes/class-help.php:52
+msgid "Not used for Claude answers / training (your choice)."
+msgstr ""
+
+#: includes/class-help.php:52
+msgid "Anthropic publishes its ranges (claude.com/crawling/bots.json)"
+msgstr ""
+
+#: includes/class-help.php:53
+msgid "Follows Google: blocking Google's network also removes you from Google Search."
+msgstr ""
+
+#: includes/class-help.php:54
+msgid "Not used in Perplexity answers."
+msgstr ""
+
+#: includes/class-help.php:54
+msgid "Published ranges (perplexity.com/perplexitybot.json), mostly on Amazon AS16509"
+msgstr ""
+
+#: includes/class-help.php:55
+msgid "Unclear: xAI publishes no crawler list and is reported to use ordinary browser identities."
+msgstr ""
+
+#: includes/class-help.php:55
+msgid "xAI AS63179 reported; often cloud networks"
+msgstr ""
+
+#: includes/class-help.php:56
+msgid "Uptime monitors, external cron, backup services"
+msgstr ""
+
+#: includes/class-help.php:56
+msgid "False \"site down\" alerts, missed backups."
+msgstr ""
+
+#: includes/class-help.php:56
+msgid "Usually Amazon, Google, Hetzner, DigitalOcean"
+msgstr ""
+
+#: includes/class-help.php:56
+msgid "Many"
+msgstr ""
+
+#: includes/class-help.php:67
+msgid "Both rule sets run. A visitor is blocked when either blocks it; the plugin's allow list cannot open a port that ufw closes."
+msgstr ""
+
+#: includes/class-help.php:68
+msgid "Both run. Some firewalld versions rebuild the whole nftables rule set on reload, which removes the plugin's table until the next run of casnb-apply (the systemd timer re-applies it)."
+msgstr ""
+
+#: includes/class-help.php:69
+msgid "CSF rebuilds iptables on every restart and removes foreign chains (the plugin's \"ipset\" backend). CSF can also block countries itself (CC_DENY), which then applies twice. Prefer the \"nft\" backend, or call casnb-apply from /usr/local/csf/bin/csfpost.sh."
+msgstr ""
+
+#: includes/class-help.php:70
+msgid "No conflict: fail2ban adds its own chains for bad logins. Both apply."
+msgstr ""
+
+#: includes/class-help.php:71
+msgid "Uses its own ipsets and white/black lists. Its white list does not cancel the plugin's server-level drops, and the other way round."
+msgstr ""
+
+#: includes/class-help.php:72
+msgid "Plesk rewrites iptables when you apply firewall changes, and rewrites nginx files from templates. Put the plugin's nginx include in a custom template or /etc/nginx/conf.d, and use the \"nft\" backend."
+msgstr ""
+
+#: includes/class-help.php:73
+msgid "Two separate rule sets are active and \"iptables -L\" shows only one of them. Hard to debug; the Server check report lists both."
+msgstr ""
+
+#: includes/class-help.php:74
+msgid "Containers with published ports bypass the INPUT chain (they use FORWARD), so server-level blocking does not protect a site that runs inside Docker. Site-level (WordPress) blocking still works."
+msgstr ""
+
+#: includes/class-help.php:75
+msgid "Other WordPress security plugins (Wordfence, Solid Security, All-In-One WP Security)"
+msgstr ""
+
+#: includes/class-help.php:75
+msgid "Their country blocking runs too; a visitor allowed here can be blocked there. Their login limits and this plugin do not interfere."
+msgstr ""
+
+#: includes/class-help.php:75
+msgid "Check their \"country blocking\" pages"
+msgstr ""
+
+#: includes/class-help.php:76
+msgid "Cloudflare WAF, hosting or cloud firewalls"
+msgstr ""
+
+#: includes/class-help.php:76
+msgid "They run before the visitor reaches the server and cannot be seen from here. A block there looks like the site is down for that visitor."
+msgstr ""
+
+#: includes/class-help.php:76
+msgid "Check your Cloudflare / hosting panel"
+msgstr ""
+
+#: includes/class-help.php:86
+msgid "Who needs to reach your site, and what blocking can break"
+msgstr ""
+
+#: includes/class-help.php:87
+msgid "This plugin blocks INCOMING connections only (visits to your website). Everything your server downloads itself (updates, packages, e-mail sending) is outgoing and keeps working. The rows marked \"in\" are services that must reach your site; blocking their network or country breaks the feature named."
+msgstr ""
+
+#: includes/class-help.php:88
+msgid "Checked on 2026-12-09. Networks and countries change and may be incomplete or wrong for your server. Test any address on the Overview tab before you block a whole network."
+msgstr ""
+
+#: includes/class-help.php:89
+msgid "Service"
+msgstr ""
+
+#: includes/class-help.php:89
+msgid "Direction"
+msgstr ""
+
+#: includes/class-help.php:89
+msgid "If blocked"
+msgstr ""
+
+#: includes/class-help.php:89
+msgid "Network (ASN)"
+msgstr ""
+
+#: includes/class-help.php:91
+msgid "in (can be blocked)"
+msgstr ""
+
+#: includes/class-help.php:91
+msgid "out (never blocked)"
+msgstr ""
+
+#: includes/class-help.php:94
+msgid "To keep blocking on while something must get through: add its network to \"Always allow these ASNs\" (Blocking rules tab, ready-made lists for search engines and social networks), add its addresses to the allow list, or use \"Pause blocking\" on the Overview tab for a few hours."
+msgstr ""
+
+#: includes/class-help.php:96
+msgid "Conflicts with other firewalls (server level)"
+msgstr ""
+
+#: includes/class-help.php:97
+msgid "Site-level blocking (inside WordPress) does not touch any firewall. The optional server-level part adds its own nftables table (or iptables chain with ipset sets) that drops web traffic (port 443, and port 80 if you choose) from blocked networks. It never touches SSH, other ports or outgoing traffic. Other firewalls keep running next to it:"
+msgstr ""
+
+#: includes/class-help.php:98
+msgid "Tool"
+msgstr ""
+
+#: includes/class-help.php:98
+msgid "What can happen and what it means"
+msgstr ""
+
+#: includes/class-help.php:98
+msgid "Check before (read only)"
+msgstr ""
+
+#: includes/class-help.php:103
+msgid "Before installing the server part: run the read-only \"Server check\" (step 1 and the existing-blocks report), and save a copy of the current rules: sudo nft list ruleset > ~/firewall-before.txt; sudo iptables-save > ~/iptables-before.txt. To undo the plugin's server rules at any time: sudo casnb-apply --remove."
+msgstr ""
+
+#: includes/class-installer.php:542
+msgid "no folder could be created"
+msgstr ""
+
+#: includes/class-installer.php:560
+#: includes/class-installer.php:568
+msgid "the files could not be copied (disk full or permissions)"
+msgstr ""
+
+#: includes/class-lookup.php:226
+msgid "main"
+msgstr ""
+
+#: includes/class-notices.php:211
+msgid "Messages from the developer are turned off."
+msgstr ""
+
+#: includes/class-notices.php:233
+msgid "The message file could not be read. The messages you already have are kept."
+msgstr ""
+
+#. translators: %d: number of messages
+#: includes/class-notices.php:244
+#, php-format
+msgid "Messages checked: %d message(s) available."
+msgstr ""
+
+#: includes/class-notices.php:263
+msgid "Country & ASN Block:"
+msgstr ""
+
+#: includes/class-notices.php:263
+msgid "Read the message"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/class-plugin-details.php:81
+#, php-format
+msgid "More information about %s"
+msgstr ""
+
+#: includes/class-plugin-details.php:83
+msgid "View details"
+msgstr ""
+
+#: includes/class-plugin-details.php:204
+msgid "The pictures are in the GitHub repository and, once the plugin is listed, on its WordPress.org page."
+msgstr ""
+
+#: includes/class-plugin-details.php:208
+msgid "View"
+msgstr ""
+
+#: includes/class-plugin-details.php:227
+msgid "Description"
+msgstr ""
+
+#: includes/class-plugin-details.php:228
+msgid "Installation"
+msgstr ""
+
+#: includes/class-plugin-details.php:229
+msgid "FAQ"
+msgstr ""
+
+#: includes/class-plugin-details.php:230
+msgid "Changelog"
+msgstr ""
+
+#: includes/class-plugin-details.php:231
+msgid "Screenshots"
+msgstr ""
+
+#: includes/class-plugin-details.php:236
+msgid "Version:"
+msgstr ""
+
+#: includes/class-plugin-details.php:237
+msgid "Requires WordPress:"
+msgstr ""
+
+#: includes/class-plugin-details.php:238
+msgid "Tested up to:"
+msgstr ""
+
+#: includes/class-plugin-details.php:239
+msgid "Requires PHP:"
+msgstr ""
+
+#: includes/class-plugin-details.php:240
+msgid "Tested up to PHP:"
+msgstr ""
+
+#: includes/class-plugin-details.php:241
+msgid "Tested with PHP:"
+msgstr ""
+
+#: includes/class-plugin-details.php:251
+msgid "Block visitors by country or network (ASN), with emergency login and a local IP database."
+msgstr ""
+
+#: includes/class-plugin-details.php:273
+msgid "Links:"
+msgstr ""
+
+#: includes/class-plugin-details.php:273
+msgid "Manual"
+msgstr ""
+
+#: includes/class-plugin-details.php:274
+msgid "Shown from:"
+msgstr ""
+
+#: includes/class-plugin-details.php:274
+msgid "this plugin's readme.txt (WordPress shows its own window once the plugin is listed on WordPress.org)"
+msgstr ""
+
+#. translators: %s: note
+#: includes/class-protection.php:95
+#, php-format
+msgid "allow list (%s)"
+msgstr ""
+
+#. translators: %s: note
+#: includes/class-protection.php:95
+msgid "allow list"
+msgstr ""
+
+#: includes/class-protection.php:97
+msgid "this server's own address"
+msgstr ""
+
+#: includes/class-protection.php:99
+msgid "local / private network"
+msgstr ""
+
+#. translators: %s: date and time (UTC)
+#: includes/class-protection.php:102
+#, php-format
+msgid "emergency sign-in, until %s UTC"
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-protection.php:105
+#, php-format
+msgid "an administrator logged in from here on %s"
+msgstr ""
+
+#: includes/class-protection.php:197
+msgid "This address is not in the list."
+msgstr ""
+
+#: includes/class-protection.php:201
+msgid "This is the address this server answers on right now, so it cannot be removed (it would be added back at once)."
+msgstr ""
+
+#. translators: %s: country
+#: includes/class-protection.php:536
+#, php-format
+msgid "You removed your country (%s) from the protected countries, so it is not added back. Your current IP address is still checked below and allowed if the rules would block it."
+msgstr ""
+
+#. translators: %s: country
+#: includes/class-protection.php:541
+#, php-format
+msgid "Your country (%s) was added to the protected countries, so country rules never block it. You can remove it on the Lock-out safety tab."
+msgstr ""
+
+#. translators: 1: IP, 2: reason
+#: includes/class-protection.php:552
+#, php-format
+msgid "The new rules would have blocked your own IP %1$s (%2$s), so it was added to the allow list."
+msgstr ""
+
+#: includes/class-server-check.php:298
+msgid "nginx in front of Apache"
+msgstr ""
+
+#: includes/class-server-check.php:300
+msgid "nginx passes the visitor address to Apache in the X-Real-IP header. The plugin should read that header and trust only 127.0.0.1 and ::1. Click the button to set this up."
+msgstr ""
+
+#: includes/class-server-check.php:301
+msgid "nginx forwards to Apache, but no \"proxy_set_header X-Real-IP $remote_addr;\" line was found. Add it to the nginx location that proxies to Apache (see the Help tab), reload nginx, then use the button."
+msgstr ""
+
+#: includes/class-server-check.php:307
+msgid "nginx with PHP-FPM (no Apache)"
+msgstr ""
+
+#: includes/class-server-check.php:308
+msgid "PHP receives the connection address directly from nginx. Keep \"No proxy\" unless Cloudflare or a load balancer is in front."
+msgstr ""
+
+#: includes/class-server-check.php:313
+msgid "Apache only"
+msgstr ""
+
+#: includes/class-server-check.php:314
+msgid "Apache faces the internet. Keep \"No proxy\" unless Cloudflare or a load balancer is in front."
+msgstr ""
+
+#: includes/class-server-check.php:329
+msgid "Cloudflare is handled by nginx (real_ip)"
+msgstr ""
+
+#. translators: %s: list of ranges
+#: includes/class-server-check.php:332
+#, php-format
+msgid "nginx turns the Cloudflare address into the real visitor address. Your nginx list is missing these Cloudflare ranges: %s. Visitors through them would all look like Cloudflare. Copy the current list from the IP detection tab into nginx."
+msgstr ""
+
+#: includes/class-server-check.php:333
+msgid "Your nginx list contains every Cloudflare range the plugin knows."
+msgstr ""
+
+#: includes/class-server-check.php:334
+msgid "Because nginx already does the work, the plugin must read X-Real-IP (the \"nginx\" setting), not the Cloudflare header. The plugin will also keep its Cloudflare list fresh every day so this check stays accurate."
+msgstr ""
+
+#. translators: %s: list of firewalls
+#: includes/class-server-check.php:357
+#, php-format
+msgid "Other firewall tools are running: %s"
+msgstr ""
+
+#: includes/class-server-check.php:358
+msgid "They can work together with the plugin, but read \"Conflicts with other firewalls\" on the Help tab first. In short: a visitor is blocked if ANY firewall blocks it, and the plugin's allow list cannot open what another firewall closes. CSF and some panels rebuild iptables when they restart; use the \"nft\" backend (separate table) or add the plugin's rule to their custom hooks."
+msgstr ""
+
+#: includes/class-server-check.php:363
+msgid "No other firewall service is running"
+msgstr ""
+
+#: includes/class-server-check.php:364
+msgid "Server-level blocking can be added without conflicts. Rules set by your hosting company outside the server cannot be seen from here."
+msgstr ""
+
+#. translators: %s: backend name
+#: includes/class-server-check.php:382
+#, php-format
+msgid "Server level: recommended firewall backend \"%s\""
+msgstr ""
+
+#: includes/class-server-check.php:384
+msgid "Neither nftables nor ipset is installed. Use nginx-only blocking (CASNB_FW=none) or install nftables with: apt install nftables"
+msgstr ""
+
+#. translators: %s: backend name
+#: includes/class-server-check.php:386
+#, php-format
+msgid "Use CASNB_FW=%s in the systemd unit of the server kit (Server level tab). The plugin's rules live in their own table or chain and only filter web ports."
+msgstr ""
+
+#: includes/class-server-check.php:465
+msgid "On a multisite network only network administrators can use the Server check."
+msgstr ""
+
+#: includes/class-server-check.php:473
+msgid "Check your server before you block at server level"
+msgstr ""
+
+#: includes/class-server-check.php:474
+msgid "WordPress cannot look at your server's firewall or web server settings by itself. Here you copy one command, run it on the server over SSH, and paste the answer back. The plugin then explains what it found and sets itself up to match your server. The command only reads information; it changes nothing."
+msgstr ""
+
+#: includes/class-server-check.php:475
+msgid "No SSH access? You can skip this page: blocking inside WordPress works without it."
+msgstr ""
+
+#: includes/class-server-check.php:479
+msgid "Step 1: read the server (read only)"
+msgstr ""
+
+#: includes/class-server-check.php:480
+msgid "1. Connect to the server with SSH as a user that may use sudo. 2. Click \"Copy\", paste the text into the terminal and press Enter (it is the readable script shown below, run with sudo). 3. Copy everything it prints (from \"=== CASNB CHECK 1 BEGIN ===\" to \"END ===\") and paste it into the box below."
+msgstr ""
+
+#: includes/class-server-check.php:482
+#: includes/class-server-check.php:527
+msgid "Show exactly what this command runs"
+msgstr ""
+
+#: includes/class-server-check.php:485
+msgid "Paste the answer here:"
+msgstr ""
+
+#: includes/class-server-check.php:486
+msgid "Read the answer"
+msgstr ""
+
+#: includes/class-server-check.php:491
+msgid "What the plugin found"
+msgstr ""
+
+#. translators: 1: operating system, 2: date
+#: includes/class-server-check.php:493
+#, php-format
+msgid "Server: %1$s. Answer pasted on %2$s."
+msgstr ""
+
+#: includes/class-server-check.php:497
+msgid "Use the nginx setting and keep the Cloudflare list fresh"
+msgstr ""
+
+#: includes/class-server-check.php:497
+msgid "Use the nginx setting (X-Real-IP from 127.0.0.1)"
+msgstr ""
+
+#: includes/class-server-check.php:501
+msgid "Forget this answer"
+msgstr ""
+
+#: includes/class-server-check.php:506
+msgid "Step 2 (optional): list every block that already exists on the server"
+msgstr ""
+
+#: includes/class-server-check.php:507
+msgid "This collects the blocks of every firewall and web server tool it knows into one CSV file you can open in a spreadsheet. It is a best effort: the list may be incomplete or partly wrong, and firewalls of your hosting company outside the server cannot be seen."
+msgstr ""
+
+#: includes/class-server-check.php:508
+msgid "Show the command for the existing-blocks report"
+msgstr ""
+
+#: includes/class-server-check.php:509
+msgid "Where the report is saved"
+msgstr ""
+
+#: includes/class-server-check.php:511
+msgid "Public folder of this site (what visitors can open)"
+msgstr ""
+
+#: includes/class-server-check.php:512
+msgid "One level above it"
+msgstr ""
+
+#: includes/class-server-check.php:513
+msgid "Report folder"
+msgstr ""
+
+#: includes/class-server-check.php:514
+msgid "File name"
+msgstr ""
+
+#: includes/class-server-check.php:514
+msgid "(date, hour and minute, so every report has its own name)"
+msgstr ""
+
+#: includes/class-server-check.php:515
+msgid "Readable by"
+msgstr ""
+
+#. translators: %s: user
+#: includes/class-server-check.php:515
+#, php-format
+msgid "root and the web server group \"%s\" (file mode 0640), so the plugin can offer it for download."
+msgstr ""
+
+#: includes/class-server-check.php:518
+msgid "This folder is outside the public folder, so nobody can open the report from the internet."
+msgstr ""
+
+#. translators: %s: path
+#: includes/class-server-check.php:521
+#, php-format
+msgid "The folder one level above the site is itself public (%s is a web root), so the report goes to /var/lib/casnb-reports instead, which no web server publishes."
+msgstr ""
+
+#: includes/class-server-check.php:524
+msgid "Tip: do step 1 first. Its answer tells the plugin the real folders and the web server user, and the table above is updated from it."
+msgstr ""
+
+#: includes/class-server-check.php:530
+msgid "Reports found"
+msgstr ""
+
+#: includes/class-server-check.php:533
+msgid "Download CSV"
+msgstr ""
+
+#: includes/class-server-check.php:538
+msgid "No report found yet in that folder (or PHP is not allowed to look there, for example because of open_basedir). You can always download the file with SFTP."
+msgstr ""
+
+#: includes/class-server-check.php:551
+#: includes/class-server-check.php:578
+#: includes/class-server-check.php:593
+#: includes/class-server-check.php:624
+msgid "Only network administrators can do this on a multisite network."
+msgstr ""
+
+#: includes/class-server-check.php:557
+msgid "The answer was not recognised. Copy everything from \"=== CASNB CHECK 1 BEGIN ===\" to \"=== CASNB CHECK 1 END ===\" and try again."
+msgstr ""
+
+#: includes/class-server-check.php:567
+msgid "Answer read. The results are below."
+msgstr ""
+
+#: includes/class-server-check.php:582
+msgid "The answer was removed."
+msgstr ""
+
+#: includes/class-server-check.php:613
+msgid "IP detection now reads X-Real-IP from nginx on this server. Check the address shown in step 1 and confirm it."
+msgstr ""
+
+#: includes/class-server-check.php:629
+msgid "Report not found."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-server-rules.php:373
+#, php-format
+msgid "The server still reads the OLD list (applied %s). Lists are no longer written there, so new protected addresses do not reach the firewall. Update the server, or click \"Keep writing to the old path\"."
+msgstr ""
+
+#. translators: 1: path the server read, 2: path the plugin writes
+#: includes/class-server-rules.php:377
+#, php-format
+msgid "The server read %1$s, but the plugin writes %2$s. Set CASNB_SRC and PathChanged to the path the plugin writes (see step 2)."
+msgstr ""
+
+#: includes/class-server-rules.php:381
+msgid "The newest list was generated more than 30 minutes ago and the server has not applied it yet. Check the timer: sudo systemctl status casnb-apply.timer casnb-apply.path, and journalctl -u casnb-apply -n 20."
+msgstr ""
+
+#: includes/class-server-rules.php:405
+msgid "The old list is gone, so the server firewall keeps its last rules. Run the three steps now."
+msgstr ""
+
+#: includes/class-server-rules.php:408
+msgid "The old folder no longer lists this site as a user, so the list is not written there. Run the three steps now."
+msgstr ""
+
+#. translators: %s: path
+#: includes/class-server-rules.php:415
+#, php-format
+msgid "Could not write the block list to the old path %s (disk full or permissions). Run the three steps now."
+msgstr ""
+
+#: includes/class-settings.php:670
+msgid "The change was not saved: the database could not be read. Nothing was changed. Please try again."
+msgstr ""
+
+#: includes/class-sources.php:113
+msgid "DB-IP Lite page (free databases)"
+msgstr ""
+
+#: includes/class-sources.php:114
+msgid "Download folder (monthly files)"
+msgstr ""
+
+#: includes/class-sources.php:115
+msgid "License: CC BY 4.0"
+msgstr ""
+
+#: includes/class-sources.php:118
+msgid "No account and no key. Choose \"DB-IP Lite\" below and click \"Save changes\" (or \"Download now\" in Setup)."
+msgstr ""
+
+#: includes/class-sources.php:119
+msgid "The plugin downloads \"IP to Country Lite\" and \"IP to ASN Lite\" (MMDB format) from download.db-ip.com, or from the GitHub mirror if that fails, and checks each file before using it."
+msgstr ""
+
+#: includes/class-sources.php:120
+msgid "A new edition appears at the start of every month; the plugin fetches it by itself."
+msgstr ""
+
+#: includes/class-sources.php:121
+msgid "By hand: download the two .mmdb.gz files from the download folder, unpack them, and upload them below (\"Upload your own MMDB file\")."
+msgstr ""
+
+#: includes/class-sources.php:122
+msgid "The country part (December 2026 edition) is already included in the plugin, so country blocking works before the first download."
+msgstr ""
+
+#: includes/class-sources.php:123
+msgid "Required: credit DB-IP on your public site (block page, footer line or the [casnb_credit] shortcode)."
+msgstr ""
+
+#: includes/class-sources.php:130
+msgid "IPtoASN website"
+msgstr ""
+
+#: includes/class-sources.php:131
+msgid "ip-location-db mirror on GitHub (MMDB files)"
+msgstr ""
+
+#: includes/class-sources.php:132
+msgid "License: PDDL 1.0 (public domain)"
+msgstr ""
+
+#: includes/class-sources.php:135
+msgid "No account, no key and no credit needed. Choose \"IPtoASN\" below and click \"Save changes\"."
+msgstr ""
+
+#: includes/class-sources.php:136
+msgid "The plugin downloads iptoasn-asn.mmdb and iptoasn-country.mmdb from the ip-location-db releases on GitHub and checks their SHA-256 checksums."
+msgstr ""
+
+#: includes/class-sources.php:137
+msgid "Updated daily. Its country is the country where the network is registered, which can differ from where a visitor really is."
+msgstr ""
+
+#: includes/class-sources.php:144
+msgid "1. Create a free IPinfo account"
+msgstr ""
+
+#: includes/class-sources.php:145
+msgid "2. Copy your token (Account, Token)"
+msgstr ""
+
+#: includes/class-sources.php:146
+msgid "About IPinfo Lite"
+msgstr ""
+
+#: includes/class-sources.php:147
+msgid "License: CC BY-SA 4.0"
+msgstr ""
+
+#: includes/class-sources.php:150
+msgid "Create a free account at ipinfo.io (link 1) and confirm your e-mail address."
+msgstr ""
+
+#: includes/class-sources.php:151
+msgid "On the main page of your IPinfo dashboard, make sure the free \"IPinfo Lite\" plan is active (one click if it is not)."
+msgstr ""
+
+#: includes/class-sources.php:152
+msgid "Open the token page (link 2) and copy your access token: a short string of letters and digits."
+msgstr ""
+
+#: includes/class-sources.php:153
+msgid "Paste it into \"IPinfo token\" right below, choose \"IPinfo Lite\" as the source and click \"Save changes\". The plugin downloads ipinfo_lite.mmdb (about 45 MB: networks and countries in one file), updated daily."
+msgstr ""
+
+#: includes/class-sources.php:154
+msgid "Treat the token like a password. It is stored hidden and never shown again; you can also put it in wp-config.php instead (see the tip below)."
+msgstr ""
+
+#: includes/class-sources.php:155
+msgid "Required: credit IPinfo on your public site."
+msgstr ""
+
+#: includes/class-sources.php:162
+msgid "1. Create a free MaxMind GeoLite account"
+msgstr ""
+
+#: includes/class-sources.php:163
+msgid "2. Manage license keys (after login)"
+msgstr ""
+
+#: includes/class-sources.php:164
+msgid "GeoLite license (EULA)"
+msgstr ""
+
+#: includes/class-sources.php:167
+msgid "Sign up for a free GeoLite account (link 1). MaxMind may refuse sign-ups from VPN addresses or throw-away e-mail addresses. Set your password from the e-mail they send."
+msgstr ""
+
+#: includes/class-sources.php:168
+msgid "Log in and open Account, \"Manage License Keys\" (link 2). Click \"Generate new license key\". If asked whether the key is for GeoIP Update, answer No."
+msgstr ""
+
+#: includes/class-sources.php:169
+msgid "Copy the license key immediately: MaxMind shows it only once. Also note your Account ID, shown above the list of keys."
+msgstr ""
+
+#: includes/class-sources.php:170
+msgid "Enter the Account ID and the license key right below, choose \"MaxMind GeoLite2\" as the source and click \"Save changes\". The plugin downloads GeoLite2-ASN and GeoLite2-Country and verifies their checksums."
+msgstr ""
+
+#: includes/class-sources.php:171
+msgid "MaxMind license: update daily or weekly, and delete data older than 30 days. If updates keep failing, the plugin deletes the MaxMind files 30 days after the last successful update and shows that date in red beforehand."
+msgstr ""
+
+#: includes/class-sources.php:172
+msgid "MaxMind data may not be redistributed or bundled with other software without a paid MaxMind license, so the plugin never ships MaxMind files."
+msgstr ""
+
+#: includes/class-sources.php:180
+msgid "Upload MMDB files that you are legally allowed to use on this website (\"Upload your own MMDB file\" on this tab), or copy them into the \"incoming\" folder and click \"Import\"."
+msgstr ""
+
+#: includes/class-sources.php:181
+msgid "They are never updated automatically; you replace them yourself. Give the credit their license asks for."
+msgstr ""

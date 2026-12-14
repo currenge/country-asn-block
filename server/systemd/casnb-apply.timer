@@ -1,0 +1,13 @@
+# Re-apply every 15 minutes and 1 minute after boot (firewall sets are not
+# persistent across reboots; ufw reloads are repaired automatically).
+[Unit]
+Description=Re-apply the Country & ASN Block block list
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=15min
+RandomizedDelaySec=60
+Persistent=true
+
+[Install]
+WantedBy=timers.target

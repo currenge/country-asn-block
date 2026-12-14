@@ -1,0 +1,24 @@
+{
+ "messages": [
+  {
+   "id": "1.2.0-welcome",
+   "date": "2026-12-09",
+   "type": "info",
+   "title": "What is new in 1.2.0",
+   "body": "Simple CSV downloads of blocked networks and countries, a forgiving network input (13335, AS13335 or ASN 13335), Pause blocking, SSL certificate checks never blocked, a read-only Server check with copy-and-paste commands, a report of existing server blocks, a daily Cloudflare list refresh that only ever adds ranges, an updatable ISO country list, and this Messages page.",
+   "link": "",
+   "min_version": "1.2.0",
+   "max_version": ""
+  },
+  {
+   "id": "1.2.0-emergency-link",
+   "date": "2026-12-09",
+   "type": "important",
+   "title": "The emergency link now asks for one click",
+   "body": "Opening the emergency link no longer turns blocking off by itself: you press a button on the page that opens. E-mail security scanners open links automatically, and they could use up the link before. Old links keep working the same way.",
+   "link": "",
+   "min_version": "1.2.0",
+   "max_version": ""
+  }
+ ]
+}

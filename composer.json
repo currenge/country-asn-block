@@ -1,0 +1,25 @@
+{
+	"name": "currenge/country-asn-block",
+	"description": "Block WordPress visitors by country and by network (ASN). Development tools only; the plugin needs no Composer packages at run time.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.3"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"wp-coding-standards/wpcs": "^3.1",
+		"phpcompatibility/phpcompatibility-wp": "^2.1"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
+		"vendor-dir": "tools/vendor",
+		"bin-dir": "tools/bin"
+	},
+	"scripts": {
+		"lint": "phpcs",
+		"test": "php tests/run-tests.php"
+	}
+}

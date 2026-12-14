@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<ruleset name="Country and ASN Block">
+	<description>WordPress coding standards + PHP 8.3 - 8.6 compatibility.</description>
+	<file>.</file>
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<exclude-pattern>tests/*</exclude-pattern>
+	<exclude-pattern>tools/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg value="sp"/>
+	<config name="testVersion" value="8.3-"/>
+	<config name="minimum_wp_version" value="6.4"/>
+	<rule ref="WordPress">
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+		<!-- Properties of the bundled MaxMind Metadata object are camelCase by design. -->
+		<exclude name="WordPress.NamingConventions.ValidVariableName.UsedPropertyNotSnakeCase"/>
+	</rule>
+	<rule ref="PHPCompatibilityWP">
+		<!-- PHP 8.6 adds "\f" to trim()'s default characters. Inputs here are IPs,
+		     codes and tokens where a form feed is invalid anyway, so both
+		     behaviours give the same result. -->
+		<exclude name="PHPCompatibility.ParameterValues.NewTrimCharactersDefault"/>
+	</rule>
+	<rule ref="WordPress.WP.I18n">
+		<properties><property name="text_domain" type="array"><element value="country-asn-block"/></property></properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties><property name="prefixes" type="array"><element value="casnb"/></property></properties>
+	</rule>
+</ruleset>

@@ -1,0 +1,6 @@
+# /etc/casnb/allow.list - root-owned allow list for server-level blocking.
+# One IP or CIDR per line. These addresses are never blocked by nginx or the
+# firewall, whatever WordPress writes. This host's own addresses and loopback
+# are added automatically.
+# 203.0.113.10        # office
+# 2001:db8:1234::/48  # home IPv6

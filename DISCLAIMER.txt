@@ -1,0 +1,16 @@
+DISCLAIMER AND TERMS OF USE - Country & ASN Block
+===============================================
+
+Country & ASN Block is provided "AS IS", without warranty of any kind, express or implied. Use it at your own risk.
+
+By installing or using this plugin, or the server scripts that come with it, you agree that:
+
+1. No warranty. The authors and contributors make no promise that the plugin is fit for a particular purpose, free of errors, or that it will block, or not block, any particular visitor. This is in addition to sections 11 and 12 of the GNU General Public License (see LICENSE).
+2. IP data is never exact. Country and network (ASN) databases are estimates. VPNs, proxies, mobile networks, satellite links, corporate gateways and recently re-assigned addresses can be placed in the wrong country or network. The plugin can block legitimate visitors, customers, payment callbacks, search engines, monitoring services or you.
+3. You are responsible for your configuration. That includes your blocking rules, the allow list, the reverse-proxy settings, the server-level scripts you install as root, and keeping a way back in (for example define( 'CASNB_DISABLE', true ); in wp-config.php and SSH access).
+4. Data licenses. Each IP database is downloaded from its provider (DB-IP, IPtoASN via the ip-location-db mirror, IPinfo, MaxMind) or uploaded by you, under that provider's license. You must follow these licenses, including attribution (DB-IP, IPinfo, MaxMind) and MaxMind's rule to delete outdated copies within 30 days. No database is shipped with the plugin.
+5. Laws. You are responsible for making sure that blocking visitors by location or network is lawful for your site and business, including consumer-protection, accessibility, anti-discrimination, sanctions and export rules where they apply.
+6. No liability. To the maximum extent permitted by law, the authors and contributors are not liable for any direct, indirect, incidental or consequential damage, including lost traffic, revenue, data or access, and lock-outs, arising from the use of, or the inability to use, this software.
+7. Server scripts. casnb-apply changes your firewall and web-server configuration as root. Read it before you install it, test it on a staging server first, and keep console access to your server.
+
+If you do not agree, do not use the plugin.
