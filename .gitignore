@@ -1,0 +1,9 @@
+/dist/
+*.mmdb
+*.mmdb.gz
+!/data/starter/*.mmdb
+.DS_Store
+/vendor-dev/
+/tools/
+/composer.lock
+/test-data/
