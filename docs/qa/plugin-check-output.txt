@@ -1,0 +1,26 @@
+# Plugin Check 2.2.0 (current version), WordPress 7.2 (current release), PHP 8.3.6; plugin = unzipped release zip (md5 f5c5344fa51fe1c29c95565817fc21ac, 4556218 bytes)
+
+$ wp plugin check country-asn-block 
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --include-experimental --include-low-severity-errors --include-low-severity-warnings
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --mode=new --include-experimental --include-low-severity-errors --include-low-severity-warnings
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --categories=plugin_repo --include-low-severity-errors --include-low-severity-warnings
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --categories=security --include-low-severity-errors --include-low-severity-warnings
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --categories=performance
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --categories=accessibility
+Success: Checks complete. No errors found.
+
+$ wp plugin check country-asn-block --categories=general
+Success: Checks complete. No errors found.
+

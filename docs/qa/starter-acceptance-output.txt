@@ -1,0 +1,19 @@
+PASS S1 starter file is in the plugin
+PASS S2 starter sha256 matches README
+PASS S3 nothing downloaded: starter in use
+PASS S4 lookups work (available)
+PASS S5 IPv4 country from starter (1.0.1.1 = CN)
+PASS S6 IPv6 country from starter
+PASS S7 no ASN data from starter
+PASS S8 blocked country blocked with starter only
+PASS S9 allowed country passes
+PASS S10 DB-IP credit on the block page
+PASS S11 DB-IP credit even when another source is chosen
+PASS S12 a download would install into the data folder, never the plugin
+PASS S13 server-level list can use the starter
+PASS S14 after download: starter no longer used
+PASS S15 after download: ASN data back
+PASS S16 starter file never changed
+PASS S17 main country missing but extra database has countries: starter not used
+PASS S18 Cloudflare range check only requires network data when it exists
+RESULT: 18 passed, 0 failed

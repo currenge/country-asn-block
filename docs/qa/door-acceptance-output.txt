@@ -1,0 +1,69 @@
+PASS D01 blocked visitor gets 403 on wp-login
+PASS D02 verification code e-mailed (6 digits)
+PASS D03 resend within a minute refused
+PASS D04 wrong verification code refused
+PASS D05 not verified yet
+PASS D06 right code verifies
+PASS D07 verified address stored
+PASS D08 used verification code cannot be reused
+PASS D09 token is 48 letters/digits
+PASS D10 link e-mailed to the verified address
+PASS D11 only a hash is stored
+PASS D12 ten backup codes XXXX-XXXX-XXXX
+PASS D13 codes stored hashed
+PASS D14 door opens from a blocked country
+PASS D15 door does not reveal the verified address
+PASS D15b paste guidance one code per line
+PASS D16 wrong token = normal blocked request
+PASS D17 no oracle: wrong token page is the block page
+PASS D18 noindex header
+PASS D19 no-referrer header
+PASS D20 frame denied
+PASS D21 no-store
+PASS D22 wrong backup code refused
+PASS D23 still blocked after wrong code
+PASS D24 pasted list (one per line, lower case, no dashes): valid code accepted
+PASS D24b only the matching code was used (9 left)
+PASS D25 success page links to the real login page
+PASS D26 login page opens for that device now
+PASS D27 another blocked device still blocked
+PASS D28 used code is gone (9 left)
+PASS D29 a used code cannot be reused
+PASS D30 owner e-mailed about the use
+PASS D31 pass lasts 24 hours
+PASS D32 WordPress login still asks for the password
+PASS D33 real WordPress login works for that device
+PASS D34 admin page opens after login
+PASS D34b wrong address gets the same neutral answer
+PASS D34c nothing is sent to a wrong address
+PASS D35 typed verified address (any case): code sent, code field shown
+PASS D36 sign-in code is 6 digits
+PASS D37 mail names the requesting IP
+PASS D38 second send within a minute refused
+PASS D39 wrong e-mailed code refused
+PASS D40 right e-mailed code accepted
+PASS D41 second device now allowed
+PASS D42 e-mailed code works once
+PASS D43 code older than 10 minutes refused
+PASS D44 after 5 wrong tries even the right code is dead
+PASS D45 after 10 wrong codes in an hour the door refuses even a right code
+PASS D46 owner e-mailed about the lock
+PASS D47 the right code was not used up while locked
+PASS D48 opening the link (GET/HEAD, mail scanners) changes nothing
+PASS D49 changed login address detected
+PASS D50 new link saves the new (moved) login address
+PASS D51 new link: no warning any more
+PASS D52 old link erased (now an ordinary blocked request)
+PASS D53 success page sends to the moved login address
+PASS D54 moving it back is detected again
+PASS D55 removed device is blocked again
+PASS D56 pass expires after 24 hours
+PASS D56b the device that really logged in stays allowed by the admin-login rule
+PASS D57 old-style emergency link goes only to the verified address
+PASS D58 not to the WordPress admin address
+PASS D59 nothing is sent without a verified address
+PASS D60 without a verified address the door offers backup codes only
+PASS D61 server-level list excludes a let-through device
+PASS D62 paste formats: whole saved file, lower case, spaces; used and wrong codes refused
+PASS D63 clean-up: blocked test address is blocked again
+RESULT: 68 passed, 0 failed
